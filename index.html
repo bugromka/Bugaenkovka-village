@@ -3,293 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="assets/favicon.png">
 <title>Бугаенковка — столица Солнечноградской Федерации | Портал госуслуг СФ</title>
-<meta name="description" content="Официальный портал деревни Бугаенковка, столицы Солнечноградской Федерации: законы СФ, лицензии на торговлю, паспорт гражданина, права на управление транспортом — автомобили, поезда, лодки и вьючный транспорт.">
+<meta name="description" content="Официальный портал деревни Бугаенковка, столицы Солнечноградской Федерации: законы СФ, лицензии, паспорт гражданина, права на транспорт. СФ виртуальна, все совпадения случайны.">
 <meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="preload" href="assets/fonts/minecraft-rus.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:'Minecraft Rus';src:url('assets/fonts/minecraft-rus.woff2') format('woff2'),url('assets/fonts/minecraft-rus.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
-:root{
-  --bg:#8f7ed6; --bg2:#7260c2; --panel:#ffffff; --panel2:#f1eefc;
-  --paper:#faf9fe; --paper2:#f0eeff; --ink:#333333; --ink2:#4b4659;
-  --grass:#8f7ed6; --grass2:#a897e8; --grass-d:#7260c2;
-  --sun:#ff6b6b; --sun2:#4ecdc4; --wood:#a897e8; --wood-d:#7260c2;
-  --stone:#8a86a3; --red:#ff6b6b; --blue:#7260c2; --cyan:#4ecdc4;
-  --line:#e8e3f5; --line-d:#ddd6ef;
-  --r:18px; --shadow:0 8px 20px rgba(0,0,0,.12);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Montserrat',system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.6;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-::selection{background:var(--sun);color:#fff}
-.pixel{font-family:'Minecraft Rus',monospace;letter-spacing:.02em}
-.emerald{width:16px;height:16px;display:inline-block;vertical-align:-2px;margin:0 2px;image-rendering:pixelated}
-.lic-meta .emerald{width:18px;height:18px;vertical-align:-3px}
-.fine .emerald{width:14px;height:14px;vertical-align:-1px}
-.price .emerald{width:16px;height:16px}
-.mono{font-family:'Montserrat',sans-serif}
-
-/* HEADER */
-header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);color:#333}
-.header-in{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
-.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
-.logo-badge{width:46px;height:46px;background:var(--sun);border:3px solid #7260c2;box-shadow:0 4px 0 #7260c2;display:grid;place-items:center;font-size:22px;image-rendering:pixelated}
-.logo-txt b{font-size:15px;letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1.1}
-.logo-txt span{font-size:11px;color:#6b6580;letter-spacing:.08em;text-transform:uppercase}
-nav{margin-left:auto;display:flex;gap:4px;align-items:center}
-nav a{padding:9px 13px;border-radius:10px;font-weight:700;font-size:13.5px;color:#4b4659;transition:.2s}
-nav a:hover{background:#f1eefc;color:#7260c2}
-nav a.btn{background:var(--grass);color:#fff;box-shadow:0 3px 0 var(--grass-d)}
-nav a.btn:hover{background:var(--grass-d);color:#fff}
-.burger{display:none;margin-left:auto;background:var(--panel2);border:1px solid var(--line);color:#7260c2;width:44px;height:44px;border-radius:10px;font-size:20px;cursor:pointer}
-
-/* HERO */
-.hero{padding:118px 20px 0;position:relative}
-.hero-in{max-width:1240px;margin:0 auto}
-.hero-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:stretch}
-.hero-card{background:rgba(131,125,189,.55);border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:36px 34px;position:relative;overflow:hidden}
-.hero-card::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 20% 0%,rgba(255,255,255,.16),transparent 60%);pointer-events:none}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);color:#fff;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.eyebrow i{width:8px;height:8px;background:#4ecdc4;border-radius:50%;box-shadow:0 0 0 4px rgba(78,205,196,.25);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
-h1{font-size:clamp(38px,5.2vw,64px);line-height:.98;font-weight:900;letter-spacing:-.02em;margin:18px 0 14px}
-h1 .hl{color:var(--sun)}
-h1 .hl2{color:var(--grass2)}
-.hero-sub{color:#f3f0fc;font-size:17px;max-width:560px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:12px;font-weight:800;font-size:15px;border:2px solid #7260c2;box-shadow:0 4px 0 #7260c2;transition:.15s;cursor:pointer}
-.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #7260c2}
-.btn-sun{background:var(--sun);color:#fff}
-.btn-sun:hover{background:#f75c5c;color:#fff}
-.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);box-shadow:none}
-.btn-ghost:hover{background:rgba(255,255,255,.24)}
-.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
-.stat{background:rgba(255,255,255,.16);border:1px solid var(--line);border-radius:14px;padding:14px}
-.stat b{font-size:22px;display:block;line-height:1}
-.stat span{font-size:12px;color:rgba(255,255,255,.8);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-.legal{margin-top:34px;border-top:1px solid var(--line);padding-top:22px;display:grid;gap:14px}
-.legal-disclaimer,.legal-license{display:flex;flex-direction:column;gap:5px}
-.legal-disclaimer b,.legal-license b{font-size:13px;color:var(--sun)}
-.legal-disclaimer span,.legal-license span{font-size:12.5px;line-height:1.55;color:#6b6580;max-width:820px}
-
-/* TICKER */
-.ticker{margin-top:22px;background:var(--sun);color:#fff;border:2px solid #7260c2;box-shadow:0 4px 0 #7260c2;border-radius:12px;padding:11px 16px;display:flex;gap:12px;align-items:center;font-weight:800;font-size:13.5px;overflow:hidden;white-space:nowrap}
-.ticker b{background:#5b4ba6;color:#fff;padding:4px 9px;border-radius:6px;font-size:11px;letter-spacing:.08em;flex-shrink:0}
-.ticker span{overflow:hidden;text-overflow:ellipsis}
-
-/* SECTIONS */
-section{padding:76px 20px}
-.wrap{max-width:1240px;margin:0 auto}
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
-.sec-kicker{font-family:'Minecraft Rus',monospace;font-size:12.5px;color:var(--sun);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
-.sec-head h2{font-size:clamp(28px,3.6vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1.05}
-.sec-head p{color:rgba(255,255,255,.85);max-width:520px;font-size:15.5px}
-.paper-sec{background:var(--paper);color:var(--ink)}
-.paper-sec .sec-head p{color:var(--ink2)}
-.paper-sec .sec-head h2{color:#7260c2}
-.paper-sec .sec-kicker{color:#7260c2}
-
-/* SERVICES */
-.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:.2s;position:relative;color:#333}
-.svc:hover{transform:translateY(-4px);border-color:#a897e8}
-.svc-ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;border:2px solid #7260c2;box-shadow:0 3px 0 #7260c2}
-.svc h3{font-size:17px;margin-bottom:6px}
-.svc p{font-size:13.5px;color:#6b6580;line-height:1.55}
-.svc .go{margin-top:14px;font-size:13px;font-weight:800;color:var(--grass-d);display:inline-flex;gap:6px;align-items:center}
-.svc .tag{position:absolute;top:16px;right:16px;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:#f1eefc;color:#7260c2}
-
-/* LAWS */
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.tab{padding:11px 18px;border-radius:999px;border:1px solid var(--line-d);background:#fff;font-weight:800;font-size:14px;cursor:pointer;color:var(--ink2);transition:.2s}
-.tab.active{background:var(--grass-d);color:#fff;border-color:var(--grass-d)}
-.law-panel{display:none;background:#fff;border:1px solid var(--line-d);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(114,96,194,.12)}
-.law-panel.active{display:block;animation:fade .3s}
-@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.search-row{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
-.search-row input{flex:1;min-width:220px;padding:13px 16px;border:2px solid var(--line-d);border-radius:12px;font:inherit;font-size:15px;background:var(--paper)}
-.search-row input:focus{outline:none;border-color:var(--grass)}
-.articles{display:grid;gap:10px}
-.article{border:1px solid var(--line-d);border-radius:14px;padding:16px 18px;background:var(--paper)}
-.article:hover{border-color:var(--grass)}
-.article h4{font-size:15px;display:flex;gap:10px;align-items:baseline}
-.article h4 .num{font-family:'Montserrat',sans-serif;font-size:12px;background:var(--grass-d);color:#fff;padding:3px 8px;border-radius:6px;flex-shrink:0}
-.article p{font-size:14px;color:var(--ink2);margin-top:6px}
-.article .penalty{margin-top:8px;font-size:12.5px;font-weight:800;color:#b3261e;background:#fdecea;padding:6px 10px;border-radius:8px;display:inline-block}
-.article .note{margin-top:8px;font-size:12.5px;font-weight:700;color:#0e8f86;background:#e0f7f5;padding:6px 10px;border-radius:8px;display:inline-block}
-.no-results{text-align:center;padding:30px;color:var(--ink2);font-weight:700}
-
-/* LICENSES */
-.lic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.lic{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;color:#333}
-.lic-top{padding:22px 22px 0}
-.lic-ico{width:54px;height:54px;border-radius:12px;display:grid;place-items:center;font-size:28px;border:2px solid #7260c2;box-shadow:0 3px 0 #7260c2;margin-bottom:14px}
-.lic h3{font-size:19px;line-height:1.2}
-.lic .lic-for{font-size:12.5px;color:#6b6580;font-weight:700;margin-top:4px}
-.lic-body{padding:16px 22px 22px;flex:1;display:flex;flex-direction:column}
-.lic-meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
-.lic-meta div{background:#f1eefc;border:1px solid var(--line);border-radius:10px;padding:9px 11px}
-.lic-meta b{font-size:15px;display:block}
-.lic-meta span{font-size:11px;color:#6b6580;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
-.steps{list-style:none;display:grid;gap:8px;margin-bottom:16px}
-.steps li{display:flex;gap:10px;font-size:13.5px;color:#4b4659}
-.steps li i{width:22px;height:22px;flex-shrink:0;background:var(--sun);color:#fff;border-radius:6px;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:12px;border:2px solid #7260c2}
-.lic .btn{margin-top:auto;justify-content:center}
-.lic.featured{border-color:var(--sun);box-shadow:0 0 0 1px var(--sun),0 20px 40px rgba(255,107,107,.15)}
-
-/* PASSPORT */
-.pass-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:start}
-.pass-card{background:#fff;color:var(--ink);border-radius:20px;padding:28px;border:1px solid var(--line-d);box-shadow:0 10px 30px rgba(114,96,194,.12)}
-.pass-card h3{font-size:22px;margin-bottom:6px}
-.pass-card .sub{color:var(--ink2);font-size:14px;margin-bottom:18px}
-.check-list{display:grid;gap:9px}
-.check{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line-d);border-radius:12px;padding:13px 14px;cursor:pointer;transition:.15s}
-.check:hover{border-color:var(--grass)}
-.check input{display:none}
-.check .box{width:24px;height:24px;flex-shrink:0;border:2px solid var(--ink);border-radius:6px;display:grid;place-items:center;font-weight:900;color:transparent;background:#fff;margin-top:1px}
-.check.done .box{background:var(--grass);color:#fff;border-color:var(--grass-d)}
-.check b{font-size:14.5px;display:block}
-.check span{font-size:12.5px;color:var(--ink2)}
-.check.done b{text-decoration:line-through;opacity:.6}
-.progress-wrap{margin-top:18px}
-.progress-bar{height:12px;background:#ece7f8;border-radius:999px;overflow:hidden;border:1px solid var(--line-d)}
-.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--grass),var(--grass2));transition:.4s}
-.progress-txt{font-size:13px;font-weight:800;margin-top:8px;color:var(--ink2)}
-.passport-doc{background:linear-gradient(150deg,#7260c2,#5b4ba6);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line);position:relative;overflow:hidden}
-.passport-doc::after{content:"СФ";position:absolute;right:-10px;bottom:-28px;font-size:150px;font-weight:900;opacity:.06;line-height:1}
-.doc-head{display:flex;gap:14px;align-items:center;margin-bottom:20px}
-.doc-head .flag{width:56px;height:40px;border-radius:6px;overflow:hidden;border:2px solid rgba(255,255,255,.3);flex-shrink:0;display:grid;place-items:center;background:#e03131}
-.doc-head .flag i{display:block;width:18px;height:18px;background:#ffdd55;border-radius:50%;box-shadow:0 0 0 4px rgba(255,221,85,.35)}
-.doc-head b{font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-.doc-head span{font-size:12px;color:rgba(255,255,255,.75)}
-.doc-fields{display:grid;gap:12px;position:relative;z-index:1}
-.doc-fields div{border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:8px}
-.doc-fields span{font-size:11px;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.08em;font-weight:800;display:block}
-.doc-fields b{font-size:16px}
-.doc-stamp{margin-top:20px;display:inline-block;border:2px solid var(--sun);color:var(--sun2);padding:8px 14px;border-radius:8px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:13px;transform:rotate(-3deg)}
-
-/* TRANSPORT */
-.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
-.cat{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:left;cursor:pointer;transition:.2s;color:#333;font:inherit}
-.cat:hover{transform:translateY(-3px)}
-.cat.active{border-color:var(--sun);background:var(--panel2);box-shadow:0 0 0 1px var(--sun)}
-.cat .letter{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;font-family:'Minecraft Rus',monospace;font-size:20px;color:#fff;border:2px solid #7260c2;box-shadow:0 3px 0 #7260c2;margin-bottom:12px}
-.cat h3{font-size:16px;margin-bottom:4px}
-.cat p{font-size:12.5px;color:#6b6580}
-.cat-panel{display:none;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;color:#333}
-.cat-panel.active{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;animation:fade .3s}
-.cat-panel h3{font-size:24px;margin-bottom:8px}
-.cat-panel .desc{color:#4b4659;font-size:14.5px;margin-bottom:16px}
-.req-list{list-style:none;display:grid;gap:9px}
-.req-list li{display:flex;gap:10px;font-size:14px;color:#4b4659}
-.req-list li::before{content:"✓";color:var(--grass-d);font-weight:900;flex-shrink:0}
-.exam-box{background:#f1eefc;border:1px solid var(--line);border-radius:16px;padding:20px}
-.exam-box h4{font-size:15px;margin-bottom:12px;color:#7260c2}
-.exam-box ol{padding-left:20px;display:grid;gap:8px;font-size:13.5px;color:#4b4659}
-.exam-box .price{margin-top:16px;background:var(--sun);color:#fff;border-radius:10px;padding:12px 14px;font-weight:900;text-align:center;border:2px solid #7260c2;box-shadow:0 3px 0 #7260c2}
-.pdd{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
-.pdd-card{background:#faf9fe;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
-.pdd-card .big{font-size:28px;font-weight:900;color:var(--grass-d);display:block}
-.pdd-card span{font-size:12.5px;color:#6b6580;font-weight:700}
-
-/* FINES */
-table{width:100%;border-collapse:collapse;background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;border:1px solid var(--line-d)}
-th{background:var(--grass-d);color:#fff;text-align:left;padding:14px 16px;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
-td{padding:13px 16px;border-bottom:1px solid var(--line-d);font-size:14px}
-tr:hover td{background:var(--paper)}
-td .fine{font-weight:900;color:#b3261e;white-space:nowrap}
-.table-wrap{overflow-x:auto;border-radius:16px}
-
-/* FORM BUILDER */
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
-.form-card{background:#fff;color:var(--ink);border-radius:20px;padding:26px;border:1px solid var(--line-d)}
-.form-card h3{font-size:20px;margin-bottom:4px}
-.form-card p{font-size:13.5px;color:var(--ink2);margin-bottom:16px}
-.field{margin-bottom:13px}
-.field label{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);display:block;margin-bottom:6px}
-.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:2px solid var(--line-d);border-radius:10px;font:inherit;font-size:14.5px;background:var(--paper)}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--grass)}
-.result-card{background:#7260c2;color:#fff;border-radius:20px;padding:26px;position:sticky;top:90px}
-.result-card h3{font-size:16px;color:#4ecdc4;margin-bottom:12px}
-.result-text{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);border-radius:12px;padding:16px;font-family:'Montserrat',sans-serif;font-size:13px;white-space:pre-wrap;line-height:1.7;min-height:220px}
-.result-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-.result-actions .btn{padding:11px 18px;font-size:13.5px}
-
-/* FAQ */
-.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
-.faq-q{width:100%;background:none;border:none;color:#333;padding:18px 20px;font:inherit;font-weight:800;font-size:15px;text-align:left;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
-.faq-q span{color:var(--sun);font-size:20px;flex-shrink:0;transition:.2s}
-.faq-a{max-height:0;overflow:hidden;transition:.3s;color:#4b4659;font-size:14px}
-.faq-a div{padding:0 20px 18px}
-.faq-item.open .faq-a{max-height:300px}
-.faq-item.open .faq-q span{transform:rotate(45deg)}
-
-/* FOOTER */
-footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;color:#4b4659}
-.foot-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
-.foot-in h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#7260c2;margin-bottom:14px}
-.foot-in a{display:block;font-size:14px;color:#6b6580;padding:4px 0}
-.foot-in a:hover{color:#7260c2}
-.foot-in p{font-size:13.5px;color:#8a86a3}
-.foot-bottom{max-width:1240px;margin:30px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#8a86a3}
-
-/* TOAST */
-.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,80px);background:#7260c2;color:#fff;padding:13px 20px;border-radius:12px;font-weight:800;font-size:14px;border:2px solid var(--sun);z-index:200;transition:.3s;box-shadow:var(--shadow)}
-.toast.show{transform:translate(-50%,0)}
-
-@media(max-width:1024px){
-  .svc-grid{grid-template-columns:repeat(2,1fr)}
-  .lic-grid{grid-template-columns:repeat(2,1fr)}
-  .cat-grid{grid-template-columns:repeat(2,1fr)}
-  .hero-grid{grid-template-columns:1fr}
-  .pass-grid,.form-grid,.cat-panel.active{grid-template-columns:1fr}
-  .foot-in{grid-template-columns:1fr 1fr}
-}
-@media(max-width:640px){
-  nav{display:none;position:absolute;top:70px;left:12px;right:12px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;flex-direction:column;align-items:stretch}
-  nav.open{display:flex}
-  .burger{display:block}
-  .hero-stats{grid-template-columns:repeat(2,1fr)}
-  .svc-grid,.lic-grid,.cat-grid,.pdd{grid-template-columns:1fr}
-  .hero-card{padding:26px 20px}
-  section{padding:52px 16px}
-  .foot-in{grid-template-columns:1fr}
-}
-@media print{
-  header,.ticker,.hero-actions,.result-actions,.toast,.burger{display:none!important}
-  body{background:#fff}
-  .hero,.paper-sec,section{padding:10px 0}
-  .law-panel,.cat-panel{display:block!important;margin-bottom:14px}
-}
-</style>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header>
   <div class="header-in">
-    <a class="logo" href="#top">
+    <a class="logo" href="index.html">
       <div class="logo-badge">🏰</div>
       <div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div>
     </a>
     <button class="burger" id="burger" aria-label="Меню">☰</button>
     <nav id="nav">
-      <a href="#laws">Законы</a>
-      <a href="#licenses">Лицензии</a>
-      <a href="#passport">Паспорт</a>
-      <a href="#transport">Транспорт</a>
-      <a href="#fines">Штрафы</a>
-      <a href="#apply" class="btn">🏛️ Оформление документов</a>
+      <a href="index.html" class="active">Главная</a>
+      <a href="laws.html">Законы</a>
+      <a href="licenses.html">Лицензии</a>
+      <a href="passport.html">Паспорт</a>
+      <a href="transport.html">Транспорт</a>
+      <a href="transport.html#fines">Штрафы</a>
+      <a href="apply.html" class="btn">🏛️ Оформление документов</a>
     </nav>
   </div>
 </header>
 
-<!-- HERO -->
+<main>
 <div class="hero" id="top">
   <div class="hero-in">
     <div class="hero-grid">
@@ -298,22 +43,21 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
         <h1>БУГАЕНКОВКА<br><span class="hl">столица</span> <span class="hl2">Солнечноградской<br>Федерации</span></h1>
         <p class="hero-sub">Добро пожаловать на государственный портал деревни Бугаенковка. Здесь вы найдёте законы СФ, порядок получения лицензий, паспорта гражданина и прав на управление транспортом.</p>
         <div class="hero-actions">
-          <a href="#apply" class="btn btn-sun">🏛️ Как оформить документы</a>
-          <a href="#laws" class="btn btn-ghost">📖 Читать законы</a>
+          <a href="apply.html" class="btn btn-sun">🏛️ Как оформить документы</a>
+          <a href="laws.html" class="btn btn-ghost">📖 Читать законы</a>
         </div>
         <div class="hero-stats">
-          <div class="stat"><b>1274</b><span>Жителей</span></div>
-          <div class="stat"><b>1847</b><span>Год основания</span></div>
+          <div class="stat"><b>3</b><span>Жителей</span></div>
+          <div class="stat"><b>2026</b><span>Год основания</span></div>
           <div class="stat"><b>42</b><span>Закона СФ</span></div>
           <div class="stat"><b>24/7</b><span>Сервер</span></div>
         </div>
       </div>
     </div>
-    <div class="ticker"><b>ОБЪЯВЛЕНИЕ</b><span id="tickerText">Уважаемые граждане! С 1 числа вводится новый порядок выдачи торговых лицензий — подробности в разделе «Лицензии». Не забывайте продлевать паспорта по истечении 30 игровых дней.</span></div>
+    <div class="ticker"><b>ОБЪЯВЛЕНИЕ</b><span id="tickerText">Уважаемые граждане! С 1 числа вводится новый порядок выдачи торговых лицензий — подробности в разделе «Лицензии». Все документы граждан СФ действуют бессрочно — продление не требуется.</span></div>
   </div>
 </div>
 
-<!-- SERVICES -->
 <section style="padding-top:56px">
   <div class="wrap">
     <div class="sec-head">
@@ -321,374 +65,35 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <p>Выберите услугу — портал покажет пошаговую инструкцию, список документов и стоимость. Оформление всех документов производится только лично у RomanBugaenko в Администрации д. Бугаенковка.</p>
     </div>
     <div class="svc-grid">
-      <a class="svc" href="#passport"><span class="tag">Популярно</span><div class="svc-ico" style="background:#4ecdc4">🪪</div><h3>Паспорт гражданина СФ</h3><p>Получение и продление паспорта. Без паспорта нельзя торговать, строить и ездить на транспорте.</p><span class="go">Подробнее →</span></a>
-      <a class="svc" href="#licenses"><div class="svc-ico" style="background:#a897e8">🏪</div><h3>Лицензия на торговлю</h3><p>Разрешение открыть магазин, лавку или торговать на ярмарке. Срок оформления — 1 игровой день.</p><span class="go">Подробнее →</span></a>
-      <a class="svc" href="#transport"><div class="svc-ico" style="background:#7260c2">🚂</div><h3>Права на транспорт</h3><p>Категории A–D: лодки, вьючный транспорт, автомобили и поезда. Теория + практика с инструктором.</p><span class="go">Подробнее →</span></a>
-      <a class="svc" href="#laws"><div class="svc-ico" style="background:#ff6b6b">⚖️</div><h3>Законы Федерации</h3><p>Конституция, уголовный и гражданский кодексы. Незнание закона не освобождает от ответственности.</p><span class="go">Подробнее →</span></a>
+      <a class="svc" href="passport.html"><span class="tag">Популярно</span><div class="svc-ico" style="background:#4ecdc4">🪪</div><h3>Паспорт гражданина СФ</h3><p>Получение и продление паспорта. Без паспорта нельзя торговать, строить и ездить на транспорте.</p><span class="go">Подробнее →</span></a>
+      <a class="svc" href="licenses.html"><div class="svc-ico" style="background:#a897e8">🏪</div><h3>Лицензия на торговлю</h3><p>Разрешение открыть магазин, лавку или торговать на ярмарке. Срок оформления — 1 игровой день.</p><span class="go">Подробнее →</span></a>
+      <a class="svc" href="transport.html"><div class="svc-ico" style="background:#7260c2">🚂</div><h3>Права на транспорт</h3><p>Категории A–D: лодки, вьючный транспорт, автомобили и поезда. Теория + практика с инструктором.</p><span class="go">Подробнее →</span></a>
+      <a class="svc" href="laws.html"><div class="svc-ico" style="background:#ff6b6b">⚖️</div><h3>Законы Федерации</h3><p>Конституция, уголовный и гражданский кодексы. Незнание закона не освобождает от ответственности.</p><span class="go">Подробнее →</span></a>
     </div>
   </div>
 </section>
 
-<!-- LAWS -->
-<section class="paper-sec" id="laws">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="sec-kicker">Законодательство</div><h2>Законы Солнечноградской Федерации</h2></div>
-      <p>Полный свод законов СФ. Используйте поиск, чтобы быстро найти нужную статью. Законы вступают в силу с момента публикации на портале.</p>
-    </div>
-    <div class="tabs" id="lawTabs">
-      <button class="tab active" data-panel="p-const">📜 Конституция</button>
-      <button class="tab" data-panel="p-criminal">⚔️ Уголовный кодекс</button>
-      <button class="tab" data-panel="p-civil">🏠 Гражданский кодекс</button>
-      <button class="tab" data-panel="p-honor">🤝 Кодекс чести</button>
-    </div>
-    <div class="search-row"><input type="text" id="lawSearch" placeholder="🔍 Поиск по статьям: например, «гриферство», «земля», «торговля»…"></div>
-
-    <div class="law-panel active" id="p-const">
-      <h3 style="margin-bottom:14px">Конституция Солнечноградской Федерации</h3>
-      <div class="articles" data-articles>
-        <div class="article"><h4><span class="num">Ст. 1</span> Статус Бугаенковки</h4><p>Деревня Бугаенковка является столицей и административным центром Солнечноградской Федерации. Все органы власти Федерации располагаются в Бугаенковке.</p></div>
-        <div class="article"><h4><span class="num">Ст. 2</span> Гражданство</h4><p>Гражданином СФ является лицо, получившее паспорт гражданина СФ в установленном порядке. Граждане СФ обладают равными правами и обязанностями.</p></div>
-        <div class="article"><h4><span class="num">Ст. 3</span> Свобода слова и творчества</h4><p>Каждый гражданин вправе свободно выражать своё мнение, строить, творить и торговать в рамках закона. Запрещается пропаганда гриферства и ненависти к жителям Федерации.</p></div>
-        <div class="article"><h4><span class="num">Ст. 4</span> Частная собственность</h4><p>Земельные участки, дома и имущество, приобретённые законным путём, находятся под защитой государства. Посягательство на чужую собственность преследуется по Уголовному кодексу СФ.</p></div>
-        <div class="article"><h4><span class="num">Ст. 5</span> Обязанность соблюдать законы</h4><p>Все жители Федерации, включая гостей сервера, обязаны соблюдать законы СФ. Незнание законов не является оправданием.</p></div>
-        <div class="article"><h4><span class="num">Ст. 6</span> Высшая власть</h4><p>Высшую власть в Федерации осуществляет Совет Старейшин Бугаенковки. Решения Совета обязательны к исполнению на всей территории СФ.</p></div>
-      </div>
-    </div>
-
-    <div class="law-panel" id="p-criminal">
-      <h3 style="margin-bottom:14px">Уголовный кодекс СФ</h3>
-      <div class="articles" data-articles>
-        <div class="article"><h4><span class="num">Ст. 1</span> Гриферство</h4><p>Умышленное разрушение, порча или кража чужого имущества, а также строительство в чужих границах без разрешения.</p><span class="penalty">Наказание: штраф 5–20 изумрудов, тюремное заключение до 3 дней</span></div>
-        <div class="article"><h4><span class="num">Ст. 2</span> Кража</h4><p>Тайное или открытое хищение чужого имущества, включая ресурсы из общих и личных сундуков.</p><span class="penalty">Наказание: возврат имущества + штраф 3–10 изумрудов</span></div>
-        <div class="article"><h4><span class="num">Ст. 3</span> Убийство игрока (PvP без согласия)</h4><p>Убийство другого игрока без его добровольного согласия на бой. Дуэли разрешены только по взаимному согласию или на арене.</p><span class="penalty">Наказание: штраф 10 изумрудов, тюремное заключение до 5 дней</span></div>
-        <div class="article"><h4><span class="num">Ст. 4</span> Мошенничество</h4><p>Обман при торговле: продажа поддельных товаров, невыполнение сделки, ложные объявления на ярмарке.</p><span class="penalty">Наказание: штраф 5–15 изумрудов, лишение торговой лицензии</span></div>
-        <div class="article"><h4><span class="num">Ст. 5</span> Вандализм и порча ландшафта</h4><p>Разрушение построек, дорог, ферм и природных объектов вне своего участка без разрешения администрации.</p><span class="penalty">Наказание: штраф 2–8 изумрудов + восстановление ущерба</span></div>
-        <div class="article"><h4><span class="num">Ст. 6</span> Незаконная добыча</h4><p>Добыча алмазов, золота и редких ресурсов на территориях, закрытых для добычи, без лицензии.</p><span class="penalty">Наказание: конфискация добычи + штраф 8 изумрудов</span></div>
-        <div class="article"><h4><span class="num">Ст. 7</span> Оскорбления и флуд</h4><p>Оскорбления жителей, администрации, спам и флуд в общем чате.</p><span class="penalty">Наказание: предупреждение, мут до 1 дня, бан при рецидиве</span></div>
-      </div>
-    </div>
-
-    <div class="law-panel" id="p-civil">
-      <h3 style="margin-bottom:14px">Гражданский кодекс СФ</h3>
-      <div class="articles" data-articles>
-        <div class="article"><h4><span class="num">Ст. 1</span> Земельные участки</h4><p>Каждый гражданин вправе получить земельный участок в границах Бугаенковки через администрацию. Участок регистрируется в земельном кадастре.</p><span class="note">Участок: 32×32 блока, регистрация — бесплатно</span></div>
-        <div class="article"><h4><span class="num">Ст. 2</span> Торговля</h4><p>Торговая деятельность (магазины, лавки, ярмарка) осуществляется только при наличии торговой лицензии. Без лицензии разрешена разовая продажа личных вещей.</p><span class="note">Лицензия: 10 изумрудов / 30 игровых дней</span></div>
-        <div class="article"><h4><span class="num">Ст. 3</span> Строительство</h4><p>Строительство на своём участке свободно. Постройки выше 20 блоков, башни и общественные здания требуют строительного разрешения.</p></div>
-        <div class="article"><h4><span class="num">Ст. 4</span> Сделки и договоры</h4><p>Сделки между гражданами совершаются добровольно. Рекомендуется фиксировать крупные сделки в книге сделок Администрации.</p></div>
-        <div class="article"><h4><span class="num">Ст. 5</span> Наследование</h4><p>При длительном отсутствии (более 60 игровых дней) имущество гражданина может быть передано в казну Федерации с правом восстановления по заявлению.</p></div>
-        <div class="article"><h4><span class="num">Ст. 6</span> Домашние животные</h4><p>Животные на участке — собственность владельца. Запрещается выпускать агрессивных мобов в общественные места.</p></div>
-      </div>
-    </div>
-
-    <div class="law-panel" id="p-honor">
-      <h3 style="margin-bottom:14px">Кодекс чести жителя Бугаенковки</h3>
-      <div class="articles" data-articles>
-        <div class="article"><h4><span class="num">Правило 1</span> Уважай чужой труд</h4><p>Не трогай чужие постройки, фермы и сундуки. Если сомневаешься — спроси владельца или администрацию.</p></div>
-        <div class="article"><h4><span class="num">Правило 2</span> Помогай соседям</h4><p>Жители Бугаенковки помогают друг другу: ресурсами, постройкой, защитой от монстров. Доброта — основа Федерации.</p></div>
-        <div class="article"><h4><span class="num">Правило 3</span> Честная торговля</h4><p>Указывай честную цену, не обманывай новичков. Торговая репутация — главный капитал купца.</p></div>
-        <div class="article"><h4><span class="num">Правило 4</span> Чистый мир</h4><p>Не оставляй мусор, не порти ландшафт, сажай деревья взамен срубленных. Бугаенковка — наш общий дом.</p></div>
-        <div class="article"><h4><span class="num">Правило 5</span> Слово держи</h4><p>Договорились — выполни. Нарушение слова карается потерей доверия и, при ущербе, — по Уголовному кодексу.</p></div>
-      </div>
-    </div>
-    <div class="no-results" id="noResults" style="display:none">Ничего не найдено. Попробуйте другой запрос или выберите другой кодекс.</div>
-  </div>
-</section>
-
-<!-- LICENSES -->
-<section id="licenses">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="sec-kicker">Лицензирование</div><h2>Лицензии и разрешения</h2></div>
-      <p>Для ведения предпринимательской деятельности в СФ нужна лицензия. Оформление — только лично у RomanBugaenko в Администрации д. Бугаенковка (Правительство СФ). Электронная подача документов не предусмотрена.</p>
-    </div>
-    <div class="lic-grid">
-      <div class="lic featured">
-        <div class="lic-top"><div class="lic-ico" style="background:#4ecdc4">🏪</div><h3>Торговая лицензия</h3><div class="lic-for">Магазины · Лавки · Ярмарка · Аукцион</div></div>
-        <div class="lic-body">
-          <div class="lic-meta"><div><b>10 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
-          <ul class="steps"><li><i>1</i> Получите паспорт гражданина СФ</li><li><i>2</i> Обратитесь к RomanBugaenko лично</li><li><i>3</i> Оплатите пошлину в казну Правительства СФ</li><li><i>4</i> Получите лицензию и табличку «Лицензия №…»</li></ul>
-          <button class="btn btn-sun" onclick="contactAdmin('Торговая лицензия')">Оформить у RomanBugaenko →</button>
-        </div>
-      </div>
-      <div class="lic">
-        <div class="lic-top"><div class="lic-ico" style="background:#a897e8">🏗️</div><h3>Строительная лицензия</h3><div class="lic-for">Башни · Общественные здания · Дороги</div></div>
-        <div class="lic-body">
-          <div class="lic-meta"><div><b>15 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>60 дней</b><span>Срок действия</span></div></div>
-          <ul class="steps"><li><i>1</i> Паспорт гражданина СФ</li><li><i>2</i> План постройки (схема или скриншот)</li><li><i>3</i> Согласование с архитектором Администрации</li><li><i>4</i> Оплата и выдача разрешения</li></ul>
-          <button class="btn btn-sun" onclick="contactAdmin('Строительная лицензия')">Оформить у RomanBugaenko →</button>
-        </div>
-      </div>
-      <div class="lic">
-        <div class="lic-top"><div class="lic-ico" style="background:#a897e8">⛏️</div><h3>Лицензия на добычу</h3><div class="lic-for">Шахты · Карьеры · Алмазы и золото</div></div>
-        <div class="lic-body">
-          <div class="lic-meta"><div><b>20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
-          <ul class="steps"><li><i>1</i> Паспорт + права категории B</li><li><i>2</i> Укажите место шахты на карте</li><li><i>3</i> Пройдите инструктаж по безопасности</li><li><i>4</i> Оплата и выдача лицензии</li></ul>
-          <button class="btn btn-sun" onclick="contactAdmin('Лицензия на добычу')">Оформить у RomanBugaenko →</button>
-        </div>
-      </div>
-      <div class="lic">
-        <div class="lic-top"><div class="lic-ico" style="background:#ff6b6b">🍞</div><h3>Лицензия на таверну и кухню</h3><div class="lic-for">Таверны · Пекарни · Рестораны</div></div>
-        <div class="lic-body">
-          <div class="lic-meta"><div><b>8 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
-          <ul class="steps"><li><i>1</i> Паспорт гражданина СФ</li><li><i>2</i> Торговая лицензия</li><li><i>3</i> Санитарная проверка кухни</li><li><i>4</i> Оплата и выдача лицензии</li></ul>
-          <button class="btn btn-sun" onclick="contactAdmin('Лицензия на таверну')">Оформить у RomanBugaenko →</button>
-        </div>
-      </div>
-      <div class="lic">
-        <div class="lic-top"><div class="lic-ico" style="background:#7260c2">🚜</div><h3>Лицензия на фермерство</h3><div class="lic-for">Фермы · Поля · Животноводство</div></div>
-        <div class="lic-body">
-          <div class="lic-meta"><div><b>5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>60 дней</b><span>Срок действия</span></div></div>
-          <ul class="steps"><li><i>1</i> Паспорт гражданина СФ</li><li><i>2</i> Земельный участок в кадастре</li><li><i>3</i> Заявление в сельскохозяйственный отдел</li><li><i>4</i> Оплата и выдача лицензии</li></ul>
-          <button class="btn btn-sun" onclick="contactAdmin('Лицензия на фермерство')">Оформить у RomanBugaenko →</button>
-        </div>
-      </div>
-      <div class="lic">
-        <div class="lic-top"><div class="lic-ico" style="background:#ff6b6b">💥</div><h3>Разрешение на взрывчатку</h3><div class="lic-for">ТНТ · Порох · Горные работы</div></div>
-        <div class="lic-body">
-          <div class="lic-meta"><div><b>25 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>14 дней</b><span>Срок действия</span></div></div>
-          <ul class="steps"><li><i>1</i> Паспорт + лицензия на добычу</li><li><i>2</i> План взрывных работ</li><li><i>3</i> Экзамен по безопасности (устно)</li><li><i>4</i> Оплата и выдача разрешения</li></ul>
-          <button class="btn btn-sun" onclick="contactAdmin('Разрешение на взрывчатку')">Оформить у RomanBugaenko →</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PASSPORT -->
-<section class="paper-sec" id="passport">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="sec-kicker">Документы</div><h2>Паспорт гражданина СФ</h2></div>
-      <p>Паспорт — главный документ жителя Федерации. Он нужен для торговли, строительства, получения прав и участия в выборах Совета Старейшин.</p>
-    </div>
-    <div class="pass-grid">
-      <div class="pass-card">
-        <h3>📋 Чек-лист документов</h3>
-        <p class="sub">Отмечайте пункты по мере подготовки. Прогресс сохраняется в браузере.</p>
-        <div class="check-list" id="checkList">
-          <label class="check"><input type="checkbox" data-key="c1"><span class="box">✓</span><span><b>Обращение к RomanBugaenko</b><span>Лично в Администрации д. Бугаенковка или сообщением в игре — электронная подача не предусмотрена</span></span></label>
-          <label class="check"><input type="checkbox" data-key="c2"><span class="box">✓</span><span><b>Никнейм в Minecraft</b><span>Укажите точный ник — он будет вписан в паспорт</span></span></label>
-          <label class="check"><input type="checkbox" data-key="c3"><span class="box">✓</span><span><b>Проживание в Бугаенковке</b><span>Земельный участок или дом в границах деревни</span></span></label>
-          <label class="check"><input type="checkbox" data-key="c4"><span class="box">✓</span><span><b>Отсутствие судимостей</b><span>Нет активных штрафов и тюремных сроков</span></span></label>
-          <label class="check"><input type="checkbox" data-key="c5"><span class="box">✓</span><span><b>Пошлина — 2 изумруда</b><span>Оплачивается в казну Правительства СФ при подаче</span></span></label>
-          <label class="check"><input type="checkbox" data-key="c6"><span class="box">✓</span><span><b>Фото на фоне Администрации</b><span>Скриншот персонажа у здания Администрации для архива</span></span></label>
-        </div>
-        <div class="progress-wrap">
-          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
-          <div class="progress-txt" id="progressTxt">Готово 0 из 6 — соберите документы и подавайте заявление</div>
-        </div>
-        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
-          <button class="btn btn-sun" onclick="contactAdmin('Паспорт гражданина СФ')">Как обратиться →</button>
-          <button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line-d)" onclick="resetChecks()">Сбросить</button>
-        </div>
-      </div>
-      <div class="passport-doc">
-        <div class="doc-head">
-          <div class="flag" title="Флаг СФ — красное полотно с солнцем по центру"><i></i></div>
-          <div><b>Солнечноградская Федерация</b><span>Паспорт гражданина · образец</span></div>
-        </div>
-        <div class="doc-fields">
-          <div><span>Фамилия, имя</span><b id="docName">БУГАЕНКОВСКИЙ ИВАН</b></div>
-          <div><span>Никнейм</span><b id="docNick">Ivan_Bugaenkovka</b></div>
-          <div><span>Место жительства</span><b>д. Бугаенковка, ул. Солнечная, 1</b></div>
-          <div><span>Дата выдачи</span><b id="docDate">—</b></div>
-          <div><span>Срок действия</span><b>30 игровых дней</b></div>
-          <div><span>Номер паспорта</span><b>СФ-1847-0001</b></div>
-        </div>
-        <div class="doc-stamp">★ Выдано в Бугаенковке ★</div>
-        <p style="margin-top:16px;font-size:12.5px;color:rgba(255,255,255,.8);position:relative;z-index:1">Паспорт продлевается в Администрации за 1 изумруд. Утерянный паспорт восстанавливается по заявлению с оплатой 3 изумрудов.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TRANSPORT -->
-<section id="transport">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="sec-kicker">Транспорт</div><h2>Права на управление транспортом</h2></div>
-      <p>В СФ действуют 4 категории прав. Выберите категорию, чтобы увидеть требования, программу обучения и стоимость экзамена.</p>
-    </div>
-    <div class="cat-grid" id="catGrid">
-      <button class="cat active" data-cat="a"><div class="letter" style="background:#4ecdc4">A</div><h3>Лодки и плоты</h3><p>Водный транспорт · река и озеро</p></button>
-      <button class="cat" data-cat="b"><div class="letter" style="background:#a897e8">B</div><h3>Вьючный транспорт</h3><p>Лошади · ослы · ламы · мулы</p></button>
-      <button class="cat" data-cat="c"><div class="letter" style="background:#ff6b6b">C</div><h3>Автомобили</h3><p>Легковые и грузовые машины</p></button>
-      <button class="cat" data-cat="d"><div class="letter" style="background:#7260c2">D</div><h3>Поезда</h3><p>Локомотивы · вагонетки · составы</p></button>
-    </div>
-
-    <div class="cat-panel active" id="cat-a">
-      <div>
-        <h3>🚣 Категория A — Лодки и плоты</h3>
-        <p class="desc">Даёт право управлять лодками, плотами и каноэ на реке Бугаенка, озере Солнечном и каналах деревни. Самая простая категория — подходит новичкам.</p>
-        <ul class="req-list">
-          <li>Паспорт гражданина СФ</li>
-          <li>Возраст на сервере — от 3 игровых дней</li>
-          <li>Знание правил плавания (тест из 5 вопросов)</li>
-          <li>Практика: маршрут «Причал → Остров → Причал» с инструктором</li>
-          <li>Спасательный жилет (крафт: 3 кожи + 2 верёвки) — в наличии</li>
-        </ul>
-      </div>
-      <div class="exam-box">
-        <h4>📝 Экзамен</h4>
-        <ol><li>Теория: 5 вопросов, допуск — 4 верных</li><li>Практика: плавание по маршруту без столкновений</li><li>Проверка лодки и жилета</li></ol>
-        <div class="price">Стоимость: 3 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 1 день</div>
-      </div>
-    </div>
-
-    <div class="cat-panel" id="cat-b">
-      <div>
-        <h3>🐴 Категория B — Вьючный транспорт</h3>
-        <p class="desc">Лошади, ослы, ламы и мулы — главный транспорт Бугаенковки для перевозки грузов, торговли и путешествий по суше. Категория B обязательна для лицензии на добычу.</p>
-        <ul class="req-list">
-          <li>Паспорт гражданина СФ</li>
-          <li>Возраст на сервере — от 7 игровых дней</li>
-          <li>Теория: уход за животными, правила дорог, безопасность</li>
-          <li>Практика: поездка по маршруту «Бугаенковка → Северные поля → Карьер»</li>
-          <li>Седло и поводок — в наличии</li>
-          <li>Запрещено: скачка по центральной площади и полям соседей</li>
-        </ul>
-      </div>
-      <div class="exam-box">
-        <h4>📝 Экзамен</h4>
-        <ol><li>Теория: 10 вопросов, допуск — 8 верных</li><li>Практика: маршрут с грузом (вьючные сумки)</li><li>Парковка и привязь животного</li></ol>
-        <div class="price">Стоимость: 5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 1 день</div>
-      </div>
-    </div>
-
-    <div class="cat-panel" id="cat-c">
-      <div>
-        <h3>🚗 Категория C — Автомобили</h3>
-        <p class="desc">Право на управление легковыми и грузовыми автомобилями (в том числе из модов сервера). Автомобили — быстрый способ добраться до дальних поселений Федерации.</p>
-        <ul class="req-list">
-          <li>Паспорт гражданина СФ + права категории B</li>
-          <li>Возраст на сервере — от 14 игровых дней</li>
-          <li>Теория: ПДД Бугаенковки (скоростной режим, знаки, перекрёстки)</li>
-          <li>Практика: городский маршрут с перекрёстками и парковкой</li>
-          <li>Медсправка из лазарета (1 изумруд)</li>
-          <li>Отсутствие штрафов за последние 30 дней</li>
-        </ul>
-      </div>
-      <div class="exam-box">
-        <h4>📝 Экзамен</h4>
-        <ol><li>Теория: 15 вопросов, допуск — 12 верных</li><li>Практика: город + трасса, проверка парковки</li><li>Действия при ДТП (симуляция)</li></ol>
-        <div class="price">Стоимость: 12 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 2 дня</div>
-      </div>
-    </div>
-
-    <div class="cat-panel" id="cat-d">
-      <div>
-        <h3>🚂 Категория D — Поезда</h3>
-        <p class="desc">Высшая категория: управление локомотивами и поездами на железной дороге СФ. Поезда связывают Бугаенковку с шахтами, портом и дальними деревнями.</p>
-        <ul class="req-list">
-          <li>Паспорт гражданина СФ + права категории C</li>
-          <li>Возраст на сервере — от 30 игровых дней</li>
-          <li>Теория: сигнализация, расписание, правила разъезда</li>
-          <li>Практика: рейс «Вокзал → Шахты → Порт» с инструктором</li>
-          <li>Стаж: не менее 5 поездок пассажиром</li>
-          <li>Рекомендация двух граждан СФ</li>
-        </ul>
-      </div>
-      <div class="exam-box">
-        <h4>📝 Экзамен</h4>
-        <ol><li>Теория: 20 вопросов, допуск — 17 верных</li><li>Практика: полный рейс по расписанию</li><li>Действия при аварии и эвакуации пассажиров</li></ol>
-        <div class="price">Стоимость: 20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 3 дня</div>
-      </div>
-    </div>
-
-    <div class="pdd">
-      <div class="pdd-card"><span class="big">30</span><span>блоков/ч — скорость в деревне</span></div>
-      <div class="pdd-card"><span class="big">60</span><span>блоков/ч — на трассах СФ</span></div>
-      <div class="pdd-card"><span class="big">0</span><span>алкоголя за рулём (зелья скорости — тоже)</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- FINES -->
-<section class="paper-sec" id="fines">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="sec-kicker">Ответственность</div><h2>Штрафы и взыскания</h2></div>
-      <p>Таблица штрафов за нарушения ПДД и законов СФ. Штрафы оплачиваются в казну Правительства СФ в течение 3 игровых дней.</p>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Нарушение</th><th>Статья</th><th>Штраф</th><th>Дополнительно</th></tr></thead>
-        <tbody>
-          <tr><td>Превышение скорости в деревне</td><td>ПДД, ст. 4</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Предупреждение при первом нарушении</td></tr>
-          <tr><td>Парковка в неположенном месте</td><td>ПДД, ст. 7</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Эвакуация транспорта</td></tr>
-          <tr><td>Езда без прав</td><td>УК, ст. 8</td><td><span class="fine">5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Конфискация транспорта</td></tr>
-          <tr><td>Езда в нетрезвом виде</td><td>ПДД, ст. 9</td><td><span class="fine">3 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Лишение прав на 7 дней</td></tr>
-          <tr><td>Торговля без лицензии</td><td>ГК, ст. 2</td><td><span class="fine">5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Закрытие лавки до оформления</td></tr>
-          <tr><td>Гриферство</td><td>УК, ст. 1</td><td><span class="fine">5–20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Тюрьма до 3 дней</td></tr>
-          <tr><td>Незаконная добыча алмазов</td><td>УК, ст. 6</td><td><span class="fine">8 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Конфискация добычи</td></tr>
-          <tr><td>Просроченный паспорт</td><td>ГК, ст. 1</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Запрет торговли до продления</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- APPLY -->
-<section id="apply">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="sec-kicker">Оформление документов</div><h2>Обращайтесь к RomanBugaenko</h2></div>
-      <p>Электронного оформления на портале нет: все документы — паспорта, лицензии и права — выдаются только лично. Ответственное лицо за оформление — <b style="color:var(--sun2)">RomanBugaenko</b>.</p>
-    </div>
-    <div class="form-grid">
-      <div class="form-card">
-        <h3>🏛️ Как оформить документ</h3>
-        <p>Порядок обращения — одинаковый для паспорта, лицензий и прав на транспорт.</p>
-        <ul class="steps" style="margin-bottom:18px">
-          <li><i>1</i> Соберите документы по чек-листу нужной услуги (разделы выше)</li>
-          <li><i>2</i> Найдите <b>RomanBugaenko</b> в игре или в Discord администрации</li>
-          <li><i>3</i> Придите в Правительство СФ (Администрация д. Бугаенковка): верхний мир, X -231, Y 66, Z -255 — или договоритесь о встрече в игре</li>
-          <li><i>4</i> Оплатите пошлину изумрудами и получите документ лично</li>
-        </ul>
-        <div style="background:var(--paper);border:1px solid var(--line-d);border-radius:12px;padding:14px;font-size:13.5px;color:var(--ink2)">
-          ⚠️ <b>Важно:</b> портал не принимает заявления онлайн. Документы, отправленные через сторонние формы или ботов, не действительны — оформляйтесь только у RomanBugaenko.
-        </div>
-      </div>
-      <div class="result-card">
-        <h3>👤 RomanBugaenko — оформление документов</h3>
-        <div class="doc-fields" style="margin-bottom:6px">
-          <div><span>Кто оформляет</span><b>RomanBugaenko</b></div>
-          <div><span>Что оформляет</span><b>Паспорта · Лицензии · Права A–D</b></div>
-          <div><span>Где</span><b>Правительство СФ — Администрация д. Бугаенковка (верхний мир, X -231, Y 66, Z -255)</b></div>
-          <div><span>Как связаться</span><b>Сообщение в игре или Discord администрации</b></div>
-          <div><span>Срок оформления</span><b>1 игровой день при полном пакете документов</b></div>
-        </div>
-        <div class="result-actions">
-          <button class="btn btn-sun" onclick="copyContact()">📋 Копировать контакты</button>
-        </div>
-        <p style="margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.8)">Напишите RomanBugaenko в игре (/msg RomanBugaenko) или в Discord и укажите, какой документ нужен: паспорт, лицензия или права на транспорт.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
 <section style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><div><div class="sec-kicker">Вопросы</div><h2>Частые вопросы</h2></div></div>
-    <div class="faq-item"><button class="faq-q">Сколько времени занимает получение паспорта?<span>+</span></button><div class="faq-a"><div>При полном пакете документов — 1 игровой день. Документы подаются лично в Администрации д. Бугаенковка (верхний мир, X -231, Y 66, Z -255), пошлина — 2 изумруда. Паспорт действует 30 игровых дней, продление — 1 изумруд.</div></div></div>
-    <div class="faq-item"><button class="faq-q">Можно ли торговать без лицензии?<span>+</span></button><div class="faq-a"><div>Разовая продажа личных вещей — да. Постоянная торговля (магазин, лавка, ярмарка) — только с торговой лицензией (10 изумрудов на 30 дней). Без лицензии грозит штраф 5 изумрудов и закрытие лавки.</div></div></div>
+    <div class="faq-item"><button class="faq-q">Сколько времени занимает получение паспорта?<span>+</span></button><div class="faq-a"><div>При полном пакете документов — 1 игровой день. Документы подаются лично в Администрации д. Бугаенковка (верхний мир, X -231, Y 66, Z -255), пошлина — 2 изумруда. Паспорт действует бессрочно, продление не требуется.</div></div></div>
+    <div class="faq-item"><button class="faq-q">Можно ли торговать без лицензии?<span>+</span></button><div class="faq-a"><div>Разовая продажа личных вещей — да. Постоянная торговля (магазин, лавка, ярмарка) — только с торговой лицензией (10 изумрудов, действует бессрочно). Без лицензии грозит штраф 5 изумрудов и закрытие лавки.</div></div></div>
     <div class="faq-item"><button class="faq-q">Как получить права на лошадь?<span>+</span></button><div class="faq-a"><div>Нужны паспорт гражданина СФ, возраст на сервере от 7 дней, седло и поводок. Экзамен категории B: теория (10 вопросов) и практика по маршруту «Бугаенковка → Северные поля → Карьер». Стоимость — 5 изумрудов.</div></div></div>
     <div class="faq-item"><button class="faq-q">Что будет, если меня поймают за гриферство?<span>+</span></button><div class="faq-a"><div>По Уголовному кодексу СФ: штраф 5–20 изумрудов, восстановление ущерба и тюремное заключение до 3 дней. При повторных нарушениях — бан на сервере.</div></div></div>
     <div class="faq-item"><button class="faq-q">Куда обращаться за оформлением документов?<span>+</span></button><div class="faq-a"><div>Электронной подачи нет — все документы оформляет только RomanBugaenko. Напишите ему в игре (/msg RomanBugaenko) или в Discord администрации и приходите в Правительство СФ (Администрация д. Бугаенковка): верхний мир, X -231, Y 66, Z -255.</div></div></div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="foot-in">
     <div>
-      <a class="logo" href="#top" style="margin-bottom:14px"><div class="logo-badge">🏰</div><div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div></a>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><div class="logo-badge">🏰</div><div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div></a>
       <p>Официальный портал деревни Бугаенковка — столицы Солнечноградской Федерации. Семейный Minecraft-сервер: стройте, торгуйте, путешествуйте и соблюдайте законы СФ.</p>
     </div>
-    <div><h4>Портал</h4><a href="#laws">Законы СФ</a><a href="#licenses">Лицензии</a><a href="#passport">Паспорт</a><a href="#transport">Транспорт</a><a href="#apply">Оформление документов</a></div>
-    <div><h4>Администрация</h4><a href="#apply">Администрация д. Бугаенковка</a><a href="#apply">Совет Старейшин</a><a href="#apply">Лазарет</a><a href="#apply">Железнодорожный вокзал</a></div>
-    <div><h4>Сообщество</h4><a href="#apply">Discord администрации</a><a href="#apply">Карта мира</a><a href="#apply">Правила сервера</a></div>
+    <div><h4>Портал</h4><a href="laws.html">Законы СФ</a><a href="licenses.html">Лицензии</a><a href="passport.html">Паспорт</a><a href="transport.html">Транспорт</a><a href="apply.html">Оформление документов</a></div>
+    <div><h4>Администрация</h4><a href="apply.html">Администрация д. Бугаенковка</a><a href="apply.html">Совет Старейшин</a><a href="apply.html">Лазарет</a><a href="apply.html">Железнодорожный вокзал</a></div>
+    <div><h4>Сообщество</h4><a href="apply.html">Discord администрации</a><a href="apply.html">Карта мира</a><a href="apply.html">Правила сервера</a></div>
   </div>
   <div class="legal">
     <div class="legal-disclaimer">
@@ -703,93 +108,18 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
   <div class="foot-bottom"><span>© 2026 RomanBugaenko · Правительство СФ. Все права защищены.</span><span>Сделано жителями для жителей 🏰</span></div>
 </footer>
 
-<div class="toast" id="toast">Скопировано!</div>
+
 
 <script>
 // Mobile menu
 const burger=document.getElementById('burger'),nav=document.getElementById('nav');
 burger.onclick=()=>nav.classList.toggle('open');
 nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
-
-// Law tabs
-document.querySelectorAll('#lawTabs .tab').forEach(t=>{
-  t.onclick=()=>{
-    document.querySelectorAll('#lawTabs .tab').forEach(x=>x.classList.remove('active'));
-    document.querySelectorAll('.law-panel').forEach(x=>x.classList.remove('active'));
-    t.classList.add('active');
-    document.getElementById(t.dataset.panel).classList.add('active');
-    filterLaws();
-  };
-});
-
-// Law search
-const lawSearch=document.getElementById('lawSearch');
-lawSearch.addEventListener('input',filterLaws);
-function filterLaws(){
-  const q=lawSearch.value.trim().toLowerCase();
-  let visible=0;
-  document.querySelectorAll('.law-panel.active [data-articles] .article').forEach(a=>{
-    const show=!q||a.textContent.toLowerCase().includes(q);
-    a.style.display=show?'':'none';
-    if(show)visible++;
-  });
-  document.getElementById('noResults').style.display=visible?'none':'block';
-}
-
-// Transport categories
-document.querySelectorAll('.cat').forEach(c=>{
-  c.onclick=()=>{
-    document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));
-    document.querySelectorAll('.cat-panel').forEach(x=>x.classList.remove('active'));
-    c.classList.add('active');
-    document.getElementById('cat-'+c.dataset.cat).classList.add('active');
-  };
-});
-
-// Passport checklist + localStorage
-const checks=document.querySelectorAll('#checkList input[type=checkbox]');
-function updateProgress(){
-  const total=checks.length;
-  let done=0;
-  checks.forEach(c=>{
-    c.closest('.check').classList.toggle('done',c.checked);
-    if(c.checked)done++;
-    localStorage.setItem('sf-check-'+c.dataset.key,c.checked?'1':'0');
-  });
-  document.getElementById('progressFill').style.width=(done/total*100)+'%';
-  document.getElementById('progressTxt').textContent=done===total
-    ? '✅ Все документы готовы! Подавайте заявление — паспорт будет ваш за 1 игровой день.'
-    : `Готово ${done} из ${total} — соберите документы и подавайте заявление`;
-}
-checks.forEach(c=>{
-  c.checked=localStorage.getItem('sf-check-'+c.dataset.key)==='1';
-  c.addEventListener('change',updateProgress);
-});
-updateProgress();
-function resetChecks(){checks.forEach(c=>c.checked=false);updateProgress();}
-
-// Document date
-document.getElementById('docDate').textContent=new Date().toLocaleDateString('ru-RU');
-
-// Contact RomanBugaenko (no e-filing)
-function contactAdmin(service){
-  document.getElementById('apply').scrollIntoView({behavior:'smooth'});
-  showToast('Для оформления «'+service+'» обратитесь к RomanBugaenko');
-}
-function copyContact(){
-  const txt='Оформление документов СФ (паспорт, лицензии, права): RomanBugaenko — в игре (/msg RomanBugaenko) или Discord администрации. Правительство СФ (Администрация д. Бугаенковка): верхний мир, X -231, Y 66, Z -255.';
-  navigator.clipboard.writeText(txt).then(()=>showToast('📋 Контакты скопированы!')).catch(()=>showToast('Не удалось скопировать'));
-}
-function showToast(msg){
-  const t=document.getElementById('toast');
-  t.textContent=msg;t.classList.add('show');
-  setTimeout(()=>t.classList.remove('show'),2600);
-}
-
 // FAQ accordion
 document.querySelectorAll('.faq-q').forEach(q=>{
   q.onclick=()=>q.closest('.faq-item').classList.toggle('open');
 });
 </script>
+
 </body>
 </html>

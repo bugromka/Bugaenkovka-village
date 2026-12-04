@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Законы СФ — Бугаенковка</title>
+<meta name="description" content="Законы Солнечноградской Федерации: Конституция, Уголовный кодекс, Гражданский кодекс и Кодекс чести с поиском по статьям.">
+<meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/minecraft-rus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html">
+      <div class="logo-badge">🏰</div>
+      <div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav id="nav">
+      <a href="index.html">Главная</a>
+      <a href="laws.html" class="active">Законы</a>
+      <a href="licenses.html">Лицензии</a>
+      <a href="passport.html">Паспорт</a>
+      <a href="transport.html">Транспорт</a>
+      <a href="transport.html#fines">Штрафы</a>
+      <a href="apply.html" class="btn">🏛️ Оформление документов</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-sub">
+<section class="paper-sec" id="laws">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="sec-kicker">Законодательство</div><h2>Законы Солнечноградской Федерации</h2></div>
+      <p>Полный свод законов СФ. Используйте поиск, чтобы быстро найти нужную статью. Законы вступают в силу с момента публикации на портале.</p>
+    </div>
+    <div class="tabs" id="lawTabs">
+      <button class="tab active" data-panel="p-const">📜 Конституция</button>
+      <button class="tab" data-panel="p-criminal">⚔️ Уголовный кодекс</button>
+      <button class="tab" data-panel="p-civil">🏠 Гражданский кодекс</button>
+      <button class="tab" data-panel="p-honor">🤝 Кодекс чести</button>
+    </div>
+    <div class="search-row"><input type="text" id="lawSearch" placeholder="🔍 Поиск по статьям: например, «гриферство», «земля», «торговля»…"></div>
+
+    <div class="law-panel active" id="p-const">
+      <h3 style="margin-bottom:14px">Конституция Солнечноградской Федерации</h3>
+      <div class="articles" data-articles>
+        <div class="article"><h4><span class="num">Ст. 1</span> Статус Бугаенковки</h4><p>Деревня Бугаенковка является столицей и административным центром Солнечноградской Федерации. Все органы власти Федерации располагаются в Бугаенковке.</p></div>
+        <div class="article"><h4><span class="num">Ст. 2</span> Гражданство</h4><p>Гражданином СФ является лицо, получившее паспорт гражданина СФ в установленном порядке. Граждане СФ обладают равными правами и обязанностями.</p></div>
+        <div class="article"><h4><span class="num">Ст. 3</span> Свобода слова и творчества</h4><p>Каждый гражданин вправе свободно выражать своё мнение, строить, творить и торговать в рамках закона. Запрещается пропаганда гриферства и ненависти к жителям Федерации.</p></div>
+        <div class="article"><h4><span class="num">Ст. 4</span> Частная собственность</h4><p>Земельные участки, дома и имущество, приобретённые законным путём, находятся под защитой государства. Посягательство на чужую собственность преследуется по Уголовному кодексу СФ.</p></div>
+        <div class="article"><h4><span class="num">Ст. 5</span> Обязанность соблюдать законы</h4><p>Все жители Федерации, включая гостей сервера, обязаны соблюдать законы СФ. Незнание законов не является оправданием.</p></div>
+        <div class="article"><h4><span class="num">Ст. 6</span> Высшая власть</h4><p>Высшую власть в Федерации осуществляет Совет Старейшин Бугаенковки. Решения Совета обязательны к исполнению на всей территории СФ.</p></div>
+      </div>
+    </div>
+
+    <div class="law-panel" id="p-criminal">
+      <h3 style="margin-bottom:14px">Уголовный кодекс СФ</h3>
+      <div class="articles" data-articles>
+        <div class="article"><h4><span class="num">Ст. 1</span> Гриферство</h4><p>Умышленное разрушение, порча или кража чужого имущества, а также строительство в чужих границах без разрешения.</p><span class="penalty">Наказание: штраф 5–20 изумрудов, тюремное заключение до 3 дней</span></div>
+        <div class="article"><h4><span class="num">Ст. 2</span> Кража</h4><p>Тайное или открытое хищение чужого имущества, включая ресурсы из общих и личных сундуков.</p><span class="penalty">Наказание: возврат имущества + штраф 3–10 изумрудов</span></div>
+        <div class="article"><h4><span class="num">Ст. 3</span> Убийство игрока (PvP без согласия)</h4><p>Убийство другого игрока без его добровольного согласия на бой. Дуэли разрешены только по взаимному согласию или на арене.</p><span class="penalty">Наказание: штраф 10 изумрудов, тюремное заключение до 5 дней</span></div>
+        <div class="article"><h4><span class="num">Ст. 4</span> Мошенничество</h4><p>Обман при торговле: продажа поддельных товаров, невыполнение сделки, ложные объявления на ярмарке.</p><span class="penalty">Наказание: штраф 5–15 изумрудов, лишение торговой лицензии</span></div>
+        <div class="article"><h4><span class="num">Ст. 5</span> Вандализм и порча ландшафта</h4><p>Разрушение построек, дорог, ферм и природных объектов вне своего участка без разрешения администрации.</p><span class="penalty">Наказание: штраф 2–8 изумрудов + восстановление ущерба</span></div>
+        <div class="article"><h4><span class="num">Ст. 6</span> Незаконная добыча</h4><p>Добыча алмазов, золота и редких ресурсов на территориях, закрытых для добычи, без лицензии.</p><span class="penalty">Наказание: конфискация добычи + штраф 8 изумрудов</span></div>
+        <div class="article"><h4><span class="num">Ст. 7</span> Оскорбления и флуд</h4><p>Оскорбления жителей, администрации, спам и флуд в общем чате.</p><span class="penalty">Наказание: предупреждение, мут до 1 дня, бан при рецидиве</span></div>
+      </div>
+    </div>
+
+    <div class="law-panel" id="p-civil">
+      <h3 style="margin-bottom:14px">Гражданский кодекс СФ</h3>
+      <div class="articles" data-articles>
+        <div class="article"><h4><span class="num">Ст. 1</span> Земельные участки</h4><p>Каждый гражданин вправе получить земельный участок в границах Бугаенковки через администрацию. Участок регистрируется в земельном кадастре.</p><span class="note">Участок: 32×32 блока, регистрация — бесплатно</span></div>
+        <div class="article"><h4><span class="num">Ст. 2</span> Торговля</h4><p>Торговая деятельность (магазины, лавки, ярмарка) осуществляется только при наличии торговой лицензии. Без лицензии разрешена разовая продажа личных вещей.</p><span class="note">Лицензия: 10 изумрудов, действует бессрочно</span></div>
+        <div class="article"><h4><span class="num">Ст. 3</span> Строительство</h4><p>Строительство на своём участке свободно. Постройки выше 20 блоков, башни и общественные здания требуют строительного разрешения.</p></div>
+        <div class="article"><h4><span class="num">Ст. 4</span> Сделки и договоры</h4><p>Сделки между гражданами совершаются добровольно. Рекомендуется фиксировать крупные сделки в книге сделок Администрации.</p></div>
+        <div class="article"><h4><span class="num">Ст. 5</span> Наследование</h4><p>При длительном отсутствии (более 60 игровых дней) имущество гражданина может быть передано в казну Федерации с правом восстановления по заявлению.</p></div>
+        <div class="article"><h4><span class="num">Ст. 6</span> Домашние животные</h4><p>Животные на участке — собственность владельца. Запрещается выпускать агрессивных мобов в общественные места.</p></div>
+      </div>
+    </div>
+
+    <div class="law-panel" id="p-honor">
+      <h3 style="margin-bottom:14px">Кодекс чести жителя Бугаенковки</h3>
+      <div class="articles" data-articles>
+        <div class="article"><h4><span class="num">Правило 1</span> Уважай чужой труд</h4><p>Не трогай чужие постройки, фермы и сундуки. Если сомневаешься — спроси владельца или администрацию.</p></div>
+        <div class="article"><h4><span class="num">Правило 2</span> Помогай соседям</h4><p>Жители Бугаенковки помогают друг другу: ресурсами, постройкой, защитой от монстров. Доброта — основа Федерации.</p></div>
+        <div class="article"><h4><span class="num">Правило 3</span> Честная торговля</h4><p>Указывай честную цену, не обманывай новичков. Торговая репутация — главный капитал купца.</p></div>
+        <div class="article"><h4><span class="num">Правило 4</span> Чистый мир</h4><p>Не оставляй мусор, не порти ландшафт, сажай деревья взамен срубленных. Бугаенковка — наш общий дом.</p></div>
+        <div class="article"><h4><span class="num">Правило 5</span> Слово держи</h4><p>Договорились — выполни. Нарушение слова карается потерей доверия и, при ущербе, — по Уголовному кодексу.</p></div>
+      </div>
+    </div>
+    <div class="no-results" id="noResults" style="display:none">Ничего не найдено. Попробуйте другой запрос или выберите другой кодекс.</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><div class="logo-badge">🏰</div><div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div></a>
+      <p>Официальный портал деревни Бугаенковка — столицы Солнечноградской Федерации. Семейный Minecraft-сервер: стройте, торгуйте, путешествуйте и соблюдайте законы СФ.</p>
+    </div>
+    <div><h4>Портал</h4><a href="laws.html">Законы СФ</a><a href="licenses.html">Лицензии</a><a href="passport.html">Паспорт</a><a href="transport.html">Транспорт</a><a href="apply.html">Оформление документов</a></div>
+    <div><h4>Администрация</h4><a href="apply.html">Администрация д. Бугаенковка</a><a href="apply.html">Совет Старейшин</a><a href="apply.html">Лазарет</a><a href="apply.html">Железнодорожный вокзал</a></div>
+    <div><h4>Сообщество</h4><a href="apply.html">Discord администрации</a><a href="apply.html">Карта мира</a><a href="apply.html">Правила сервера</a></div>
+  </div>
+  <div class="legal">
+    <div class="legal-disclaimer">
+      <b>⚠️ Уведомление</b>
+      <span>Солнечноградская Федерация (СФ) и деревня Бугаенковка — вымышленные образования внутри игры Minecraft. СФ является виртуальной и не имеет отношения к реальным событиям, лицам, организациям и государствам. Все совпадения случайны.</span>
+    </div>
+    <div class="legal-license">
+      <b>📜 Лицензия на материалы портала</b>
+      <span>Все материалы портала (тексты, структура, дизайн, графика) являются интеллектуальной собственностью RomanBugaenko и охраняются авторским правом. Любое копирование, распространение, изменение или использование материалов полностью или частично без предварительного письменного согласия RomanBugaenko запрещено.</span>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 RomanBugaenko · Правительство СФ. Все права защищены.</span><span>Сделано жителями для жителей 🏰</span></div>
+</footer>
+
+
+
+<script>
+// Mobile menu
+const burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.onclick=()=>nav.classList.toggle('open');
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+// Law tabs
+document.querySelectorAll('#lawTabs .tab').forEach(t=>{
+  t.onclick=()=>{
+    document.querySelectorAll('#lawTabs .tab').forEach(x=>x.classList.remove('active'));
+    document.querySelectorAll('.law-panel').forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    document.getElementById(t.dataset.panel).classList.add('active');
+    filterLaws();
+  };
+});
+// Law search
+const lawSearch=document.getElementById('lawSearch');
+lawSearch.addEventListener('input',filterLaws);
+function filterLaws(){
+  const q=lawSearch.value.trim().toLowerCase();
+  let visible=0;
+  document.querySelectorAll('.law-panel.active [data-articles] .article').forEach(a=>{
+    const show=!q||a.textContent.toLowerCase().includes(q);
+    a.style.display=show?'':'none';
+    if(show)visible++;
+  });
+  document.getElementById('noResults').style.display=visible?'none':'block';
+}
+</script>
+
+</body>
+</html>
