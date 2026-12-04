@@ -4,7 +4,7 @@
   --paper:#faf9fe; --paper2:#f0eeff; --ink:#333333; --ink2:#4b4659;
   --grass:#8f7ed6; --grass2:#a897e8; --grass-d:#7260c2;
   --sun:#7260c2; --sun2:#4ecdc4; --wood:#a897e8; --wood-d:#7260c2;
-  --stone:#8a86a3; --red:#ff6b6b; --blue:#7260c2; --cyan:#4ecdc4;
+  --stone:#8a86a3; --blue:#7260c2; --cyan:#4ecdc4;
   --line:#e8e3f5; --line-d:#ddd6ef;
   --r:18px; --shadow:0 8px 20px rgba(0,0,0,.12);
 }
@@ -65,9 +65,6 @@ h1 .hl2{color:#fff}
 .legal-disclaimer span,.legal-license span{font-size:12.5px;line-height:1.55;color:#6b6580;max-width:820px}
 
 /* TICKER */
-.ticker{margin-top:22px;background:#fff;color:#7260c2;border:2px solid #7260c2;box-shadow:0 4px 0 #7260c2;border-radius:12px;padding:11px 16px;display:flex;gap:12px;align-items:center;font-weight:800;font-size:13.5px;overflow:hidden;white-space:nowrap}
-.ticker b{background:#7260c2;color:#fff;padding:4px 9px;border-radius:6px;font-size:11px;letter-spacing:.08em;flex-shrink:0}
-.ticker span{overflow:hidden;text-overflow:ellipsis}
 
 /* SECTIONS */
 section{padding:76px 20px}
@@ -248,7 +245,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
   .foot-in{grid-template-columns:1fr}
 }
 @media print{
-  header,.ticker,.hero-actions,.result-actions,.toast,.burger{display:none!important}
+  header,.hero-actions,.result-actions,.toast,.burger{display:none!important}
   body{background:#fff}
   .hero,.paper-sec,section{padding:10px 0}
   .law-panel,.cat-panel{display:block!important;margin-bottom:14px}
