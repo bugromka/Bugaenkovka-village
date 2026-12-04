@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <title>Бугаенковка — столица Солнечноградской Федерации | Портал госуслуг СФ</title>
 <meta name="description" content="Официальный портал деревни Бугаенковка, столицы Солнечноградской Федерации: законы СФ, лицензии на торговлю, паспорт гражданина, права на управление транспортом — автомобили, поезда, лодки и вьючный транспорт.">
 <meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
@@ -52,7 +52,7 @@ nav a.btn:hover{background:var(--grass-d);color:#fff}
 /* HERO */
 .hero{padding:118px 20px 0;position:relative}
 .hero-in{max-width:1240px;margin:0 auto}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:stretch}
 .hero-card{background:rgba(131,125,189,.55);border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:36px 34px;position:relative;overflow:hidden}
 .hero-card::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 20% 0%,rgba(255,255,255,.16),transparent 60%);pointer-events:none}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);color:#fff;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
@@ -73,14 +73,6 @@ h1 .hl2{color:var(--grass2)}
 .stat{background:rgba(255,255,255,.16);border:1px solid var(--line);border-radius:14px;padding:14px}
 .stat b{font-size:22px;display:block;line-height:1}
 .stat span{font-size:12px;color:rgba(255,255,255,.8);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-.hero-img{border-radius:24px;overflow:hidden;border:1px solid var(--line);position:relative;min-height:420px;background:radial-gradient(circle at 50% 35%,#a897e8 0%,#7260c2 70%)}
-.hero-emblem{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
-.hero-emblem span{font-size:clamp(84px,11vw,130px);line-height:1;filter:drop-shadow(0 12px 32px rgba(255,255,255,.35))}
-.hero-emblem b{font-family:'Minecraft Rus',monospace;font-size:22px;color:var(--sun);text-shadow:0 3px 0 #7260c2}
-.hero-emblem i{font-style:normal;font-size:13.5px;color:rgba(255,255,255,.85);font-weight:600}
-.hero-img-cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:13px 15px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-.hero-img-cap b{font-size:14px;color:#7260c2}
-.hero-img-cap span{font-size:12px;color:#6b6580;display:block}
 .legal{margin-top:34px;border-top:1px solid var(--line);padding-top:22px;display:grid;gap:14px}
 .legal-disclaimer,.legal-license{display:flex;flex-direction:column;gap:5px}
 .legal-disclaimer b,.legal-license b{font-size:13px;color:var(--sun)}
@@ -172,8 +164,8 @@ section{padding:76px 20px}
 .passport-doc{background:linear-gradient(150deg,#7260c2,#5b4ba6);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line);position:relative;overflow:hidden}
 .passport-doc::after{content:"СФ";position:absolute;right:-10px;bottom:-28px;font-size:150px;font-weight:900;opacity:.06;line-height:1}
 .doc-head{display:flex;gap:14px;align-items:center;margin-bottom:20px}
-.doc-head .flag{width:56px;height:40px;border-radius:6px;overflow:hidden;border:2px solid rgba(255,255,255,.3);flex-shrink:0;display:grid;grid-template-rows:1fr 1fr 1fr}
-.doc-head .flag i{display:block}
+.doc-head .flag{width:56px;height:40px;border-radius:6px;overflow:hidden;border:2px solid rgba(255,255,255,.3);flex-shrink:0;display:grid;place-items:center;background:#e03131}
+.doc-head .flag i{display:block;width:18px;height:18px;background:#ffdd55;border-radius:50%;box-shadow:0 0 0 4px rgba(255,221,85,.35)}
 .doc-head b{font-size:13px;letter-spacing:.1em;text-transform:uppercase}
 .doc-head span{font-size:12px;color:rgba(255,255,255,.75)}
 .doc-fields{display:grid;gap:12px;position:relative;z-index:1}
@@ -256,7 +248,6 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
   .lic-grid{grid-template-columns:repeat(2,1fr)}
   .cat-grid{grid-template-columns:repeat(2,1fr)}
   .hero-grid{grid-template-columns:1fr}
-  .hero-img{min-height:320px}
   .pass-grid,.form-grid,.cat-panel.active{grid-template-columns:1fr}
   .foot-in{grid-template-columns:1fr 1fr}
 }
@@ -316,12 +307,6 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
           <div class="stat"><b>42</b><span>Закона СФ</span></div>
           <div class="stat"><b>24/7</b><span>Сервер</span></div>
         </div>
-      </div>
-      <div class="hero-img">
-        <div class="hero-emblem"><span>☀️</span><b>Бугаенковка</b><i>столица Солнечноградской Федерации</i></div>
-        <div class="hero-img-cap">
-          <div><b>Центральная площадь Бугаенковки</b><span>Правительство СФ · Торговые ряды · Железнодорожный вокзал</span></div>
-          </div>
       </div>
     </div>
     <div class="ticker"><b>ОБЪЯВЛЕНИЕ</b><span id="tickerText">Уважаемые граждане! С 1 числа вводится новый порядок выдачи торговых лицензий — подробности в разделе «Лицензии». Не забывайте продлевать паспорта по истечении 30 игровых дней.</span></div>
@@ -500,7 +485,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       </div>
       <div class="passport-doc">
         <div class="doc-head">
-          <div class="flag"><i style="background:#ff6b6b"></i><i style="background:#a897e8"></i><i style="background:#4ecdc4"></i></div>
+          <div class="flag" title="Флаг СФ — красное полотно с солнцем по центру"><i></i></div>
           <div><b>Солнечноградская Федерация</b><span>Паспорт гражданина · образец</span></div>
         </div>
         <div class="doc-fields">
