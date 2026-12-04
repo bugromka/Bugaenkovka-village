@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Оформление документов — Бугаенковка</title>
+<meta name="description" content="Оформление документов СФ: паспорта, лицензии и права выдаёт лично RomanBugaenko в Правительстве СФ. Электронная подача не предусмотрена.">
+<meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/minecraft-rus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html">
+      <div class="logo-badge">🏰</div>
+      <div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav id="nav">
+      <a href="index.html">Главная</a>
+      <a href="laws.html">Законы</a>
+      <a href="licenses.html">Лицензии</a>
+      <a href="passport.html">Паспорт</a>
+      <a href="transport.html">Транспорт</a>
+      <a href="transport.html#fines">Штрафы</a>
+      <a href="apply.html" class="btn active">🏛️ Оформление документов</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-sub">
+<section id="apply">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="sec-kicker">Оформление документов</div><h2>Обращайтесь к RomanBugaenko</h2></div>
+      <p>Электронного оформления на портале нет: все документы — паспорта, лицензии и права — выдаются только лично. Ответственное лицо за оформление — <b style="color:var(--sun2)">RomanBugaenko</b>.</p>
+    </div>
+    <div class="form-grid">
+      <div class="form-card">
+        <h3>🏛️ Как оформить документ</h3>
+        <p>Порядок обращения — одинаковый для паспорта, лицензий и прав на транспорт.</p>
+        <ul class="steps" style="margin-bottom:18px">
+          <li><i>1</i> Соберите документы по чек-листу нужной услуги (страницы «Паспорт», «Лицензии», «Транспорт»)</li>
+          <li><i>2</i> Найдите <b>RomanBugaenko</b> в игре или в Discord администрации</li>
+          <li><i>3</i> Придите в Правительство СФ (Администрация д. Бугаенковка): верхний мир, X -231, Y 66, Z -255 — или договоритесь о встрече в игре</li>
+          <li><i>4</i> Оплатите пошлину изумрудами и получите документ лично</li>
+        </ul>
+        <div style="background:var(--paper);border:1px solid var(--line-d);border-radius:12px;padding:14px;font-size:13.5px;color:var(--ink2)">
+          ⚠️ <b>Важно:</b> портал не принимает заявления онлайн. Документы, отправленные через сторонние формы или ботов, не действительны — оформляйтесь только у RomanBugaenko.
+        </div>
+      </div>
+      <div class="result-card">
+        <h3>👤 RomanBugaenko — оформление документов</h3>
+        <div class="doc-fields" style="margin-bottom:6px">
+          <div><span>Кто оформляет</span><b>RomanBugaenko</b></div>
+          <div><span>Что оформляет</span><b>Паспорта · Лицензии · Права A–D</b></div>
+          <div><span>Где</span><b>Правительство СФ — Администрация д. Бугаенковка (верхний мир, X -231, Y 66, Z -255)</b></div>
+          <div><span>Как связаться</span><b>Сообщение в игре или Discord администрации</b></div>
+          <div><span>Срок оформления</span><b>1 игровой день при полном пакете документов</b></div>
+        </div>
+        <div class="result-actions">
+          <button class="btn btn-sun" onclick="copyContact()">📋 Копировать контакты</button>
+        </div>
+        <p style="margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.8)">Напишите RomanBugaenko в игре (/msg RomanBugaenko) или в Discord и укажите, какой документ нужен: паспорт, лицензия или права на транспорт.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><div class="logo-badge">🏰</div><div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div></a>
+      <p>Официальный портал деревни Бугаенковка — столицы Солнечноградской Федерации. Семейный Minecraft-сервер: стройте, торгуйте, путешествуйте и соблюдайте законы СФ.</p>
+    </div>
+    <div><h4>Портал</h4><a href="laws.html">Законы СФ</a><a href="licenses.html">Лицензии</a><a href="passport.html">Паспорт</a><a href="transport.html">Транспорт</a><a href="apply.html">Оформление документов</a></div>
+    <div><h4>Администрация</h4><a href="apply.html">Администрация д. Бугаенковка</a><a href="apply.html">Совет Старейшин</a><a href="apply.html">Лазарет</a><a href="apply.html">Железнодорожный вокзал</a></div>
+    <div><h4>Сообщество</h4><a href="apply.html">Discord администрации</a><a href="apply.html">Карта мира</a><a href="apply.html">Правила сервера</a></div>
+  </div>
+  <div class="legal">
+    <div class="legal-disclaimer">
+      <b>⚠️ Уведомление</b>
+      <span>Солнечноградская Федерация (СФ) и деревня Бугаенковка — вымышленные образования внутри игры Minecraft. СФ является виртуальной и не имеет отношения к реальным событиям, лицам, организациям и государствам. Все совпадения случайны.</span>
+    </div>
+    <div class="legal-license">
+      <b>📜 Лицензия на материалы портала</b>
+      <span>Все материалы портала (тексты, структура, дизайн, графика) являются интеллектуальной собственностью RomanBugaenko и охраняются авторским правом. Любое копирование, распространение, изменение или использование материалов полностью или частично без предварительного письменного согласия RomanBugaenko запрещено.</span>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 RomanBugaenko · Правительство СФ. Все права защищены.</span><span>Сделано жителями для жителей 🏰</span></div>
+</footer>
+
+<div class="toast" id="toast">Скопировано!</div>
+
+<script>
+// Mobile menu
+const burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.onclick=()=>nav.classList.toggle('open');
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+// Copy contacts
+function copyContact(){
+  const txt='Оформление документов СФ (паспорт, лицензии, права): RomanBugaenko — в игре (/msg RomanBugaenko) или Discord администрации. Правительство СФ (Администрация д. Бугаенковка): верхний мир, X -231, Y 66, Z -255.';
+  navigator.clipboard.writeText(txt).then(()=>showToast('📋 Контакты скопированы!')).catch(()=>showToast('Не удалось скопировать'));
+}
+function showToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2600);
+}
+</script>
+
+</body>
+</html>

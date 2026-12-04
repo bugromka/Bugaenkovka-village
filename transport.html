@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Права на транспорт и штрафы — Бугаенковка</title>
+<meta name="description" content="Права на управление транспортом СФ: категории A–D (лодки, вьючный транспорт, автомобили, поезда), экзамены, ПДД и штрафы.">
+<meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/minecraft-rus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html">
+      <div class="logo-badge">🏰</div>
+      <div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav id="nav">
+      <a href="index.html">Главная</a>
+      <a href="laws.html">Законы</a>
+      <a href="licenses.html">Лицензии</a>
+      <a href="passport.html">Паспорт</a>
+      <a href="transport.html" class="active">Транспорт</a>
+      <a href="transport.html#fines">Штрафы</a>
+      <a href="apply.html" class="btn">🏛️ Оформление документов</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-sub">
+<section id="transport">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="sec-kicker">Транспорт</div><h2>Права на управление транспортом</h2></div>
+      <p>В СФ действуют 4 категории прав. Выберите категорию, чтобы увидеть требования, программу обучения и стоимость экзамена.</p>
+    </div>
+    <div class="cat-grid" id="catGrid">
+      <button class="cat active" data-cat="a"><div class="letter" style="background:#4ecdc4">A</div><h3>Лодки и плоты</h3><p>Водный транспорт · река и озеро</p></button>
+      <button class="cat" data-cat="b"><div class="letter" style="background:#a897e8">B</div><h3>Вьючный транспорт</h3><p>Лошади · ослы · ламы · мулы</p></button>
+      <button class="cat" data-cat="c"><div class="letter" style="background:#ff6b6b">C</div><h3>Автомобили</h3><p>Легковые и грузовые машины</p></button>
+      <button class="cat" data-cat="d"><div class="letter" style="background:#7260c2">D</div><h3>Поезда</h3><p>Локомотивы · вагонетки · составы</p></button>
+    </div>
+
+    <div class="cat-panel active" id="cat-a">
+      <div>
+        <h3>🚣 Категория A — Лодки и плоты</h3>
+        <p class="desc">Даёт право управлять лодками, плотами и каноэ на реке Бугаенка, озере Солнечном и каналах деревни. Самая простая категория — подходит новичкам.</p>
+        <ul class="req-list">
+          <li>Паспорт гражданина СФ</li>
+          <li>Возраст на сервере — от 3 игровых дней</li>
+          <li>Знание правил плавания (тест из 5 вопросов)</li>
+          <li>Практика: маршрут «Причал → Остров → Причал» с инструктором</li>
+          <li>Спасательный жилет (крафт: 3 кожи + 2 верёвки) — в наличии</li>
+        </ul>
+      </div>
+      <div class="exam-box">
+        <h4>📝 Экзамен</h4>
+        <ol><li>Теория: 5 вопросов, допуск — 4 верных</li><li>Практика: плавание по маршруту без столкновений</li><li>Проверка лодки и жилета</li></ol>
+        <div class="price">Стоимость: 3 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Оформление: 1 день</div>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="cat-b">
+      <div>
+        <h3>🐴 Категория B — Вьючный транспорт</h3>
+        <p class="desc">Лошади, ослы, ламы и мулы — главный транспорт Бугаенковки для перевозки грузов, торговли и путешествий по суше. Категория B обязательна для лицензии на добычу.</p>
+        <ul class="req-list">
+          <li>Паспорт гражданина СФ</li>
+          <li>Возраст на сервере — от 7 игровых дней</li>
+          <li>Теория: уход за животными, правила дорог, безопасность</li>
+          <li>Практика: поездка по маршруту «Бугаенковка → Северные поля → Карьер»</li>
+          <li>Седло и поводок — в наличии</li>
+          <li>Запрещено: скачка по центральной площади и полям соседей</li>
+        </ul>
+      </div>
+      <div class="exam-box">
+        <h4>📝 Экзамен</h4>
+        <ol><li>Теория: 10 вопросов, допуск — 8 верных</li><li>Практика: маршрут с грузом (вьючные сумки)</li><li>Парковка и привязь животного</li></ol>
+        <div class="price">Стоимость: 5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Оформление: 1 день</div>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="cat-c">
+      <div>
+        <h3>🚗 Категория C — Автомобили</h3>
+        <p class="desc">Право на управление легковыми и грузовыми автомобилями (в том числе из модов сервера). Автомобили — быстрый способ добраться до дальних поселений Федерации.</p>
+        <ul class="req-list">
+          <li>Паспорт гражданина СФ + права категории B</li>
+          <li>Возраст на сервере — от 14 игровых дней</li>
+          <li>Теория: ПДД Бугаенковки (скоростной режим, знаки, перекрёстки)</li>
+          <li>Практика: городский маршрут с перекрёстками и парковкой</li>
+          <li>Медсправка из лазарета (1 изумруд)</li>
+          <li>Отсутствие штрафов за последние 30 дней</li>
+        </ul>
+      </div>
+      <div class="exam-box">
+        <h4>📝 Экзамен</h4>
+        <ol><li>Теория: 15 вопросов, допуск — 12 верных</li><li>Практика: город + трасса, проверка парковки</li><li>Действия при ДТП (симуляция)</li></ol>
+        <div class="price">Стоимость: 12 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Оформление: 2 дня</div>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="cat-d">
+      <div>
+        <h3>🚂 Категория D — Поезда</h3>
+        <p class="desc">Высшая категория: управление локомотивами и поездами на железной дороге СФ. Поезда связывают Бугаенковку с шахтами, портом и дальними деревнями.</p>
+        <ul class="req-list">
+          <li>Паспорт гражданина СФ + права категории C</li>
+          <li>Возраст на сервере — от 30 игровых дней</li>
+          <li>Теория: сигнализация, расписание, правила разъезда</li>
+          <li>Практика: рейс «Вокзал → Шахты → Порт» с инструктором</li>
+          <li>Стаж: не менее 5 поездок пассажиром</li>
+          <li>Рекомендация двух граждан СФ</li>
+        </ul>
+      </div>
+      <div class="exam-box">
+        <h4>📝 Экзамен</h4>
+        <ol><li>Теория: 20 вопросов, допуск — 17 верных</li><li>Практика: полный рейс по расписанию</li><li>Действия при аварии и эвакуации пассажиров</li></ol>
+        <div class="price">Стоимость: 20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Оформление: 3 дня</div>
+      </div>
+    </div>
+
+    <div class="pdd">
+      <div class="pdd-card"><span class="big">30</span><span>блоков/ч — скорость в деревне</span></div>
+      <div class="pdd-card"><span class="big">60</span><span>блоков/ч — на трассах СФ</span></div>
+      <div class="pdd-card"><span class="big">0</span><span>алкоголя за рулём (зелья скорости — тоже)</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper-sec" id="fines">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="sec-kicker">Ответственность</div><h2>Штрафы и взыскания</h2></div>
+      <p>Таблица штрафов за нарушения ПДД и законов СФ. Штрафы оплачиваются в казну Правительства СФ в течение 3 игровых дней.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Нарушение</th><th>Статья</th><th>Штраф</th><th>Дополнительно</th></tr></thead>
+        <tbody>
+          <tr><td>Превышение скорости в деревне</td><td>ПДД, ст. 4</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Предупреждение при первом нарушении</td></tr>
+          <tr><td>Парковка в неположенном месте</td><td>ПДД, ст. 7</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Эвакуация транспорта</td></tr>
+          <tr><td>Езда без прав</td><td>УК, ст. 8</td><td><span class="fine">5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Конфискация транспорта</td></tr>
+          <tr><td>Езда в нетрезвом виде</td><td>ПДД, ст. 9</td><td><span class="fine">3 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Лишение прав на 7 дней</td></tr>
+          <tr><td>Торговля без лицензии</td><td>ГК, ст. 2</td><td><span class="fine">5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Закрытие лавки до оформления</td></tr>
+          <tr><td>Гриферство</td><td>УК, ст. 1</td><td><span class="fine">5–20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Тюрьма до 3 дней</td></tr>
+          <tr><td>Незаконная добыча алмазов</td><td>УК, ст. 6</td><td><span class="fine">8 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Конфискация добычи</td></tr>
+          <tr><td>Просроченный паспорт</td><td>ГК, ст. 1</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Запрет торговли до продления</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><div class="logo-badge">🏰</div><div class="logo-txt"><b>Бугаенковка</b><span>Солнечноградская Федерация</span></div></a>
+      <p>Официальный портал деревни Бугаенковка — столицы Солнечноградской Федерации. Семейный Minecraft-сервер: стройте, торгуйте, путешествуйте и соблюдайте законы СФ.</p>
+    </div>
+    <div><h4>Портал</h4><a href="laws.html">Законы СФ</a><a href="licenses.html">Лицензии</a><a href="passport.html">Паспорт</a><a href="transport.html">Транспорт</a><a href="apply.html">Оформление документов</a></div>
+    <div><h4>Администрация</h4><a href="apply.html">Администрация д. Бугаенковка</a><a href="apply.html">Совет Старейшин</a><a href="apply.html">Лазарет</a><a href="apply.html">Железнодорожный вокзал</a></div>
+    <div><h4>Сообщество</h4><a href="apply.html">Discord администрации</a><a href="apply.html">Карта мира</a><a href="apply.html">Правила сервера</a></div>
+  </div>
+  <div class="legal">
+    <div class="legal-disclaimer">
+      <b>⚠️ Уведомление</b>
+      <span>Солнечноградская Федерация (СФ) и деревня Бугаенковка — вымышленные образования внутри игры Minecraft. СФ является виртуальной и не имеет отношения к реальным событиям, лицам, организациям и государствам. Все совпадения случайны.</span>
+    </div>
+    <div class="legal-license">
+      <b>📜 Лицензия на материалы портала</b>
+      <span>Все материалы портала (тексты, структура, дизайн, графика) являются интеллектуальной собственностью RomanBugaenko и охраняются авторским правом. Любое копирование, распространение, изменение или использование материалов полностью или частично без предварительного письменного согласия RomanBugaenko запрещено.</span>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 RomanBugaenko · Правительство СФ. Все права защищены.</span><span>Сделано жителями для жителей 🏰</span></div>
+</footer>
+
+
+
+<script>
+// Mobile menu
+const burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.onclick=()=>nav.classList.toggle('open');
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+// Transport categories
+document.querySelectorAll('.cat').forEach(c=>{
+  c.onclick=()=>{
+    document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));
+    document.querySelectorAll('.cat-panel').forEach(x=>x.classList.remove('active'));
+    c.classList.add('active');
+    document.getElementById('cat-'+c.dataset.cat).classList.add('active');
+  };
+});
+</script>
+
+</body>
+</html>
