@@ -25,7 +25,6 @@ img{max-width:100%;display:block}
 header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);color:#333}
 .header-in{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
 .logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
-.logo-badge{width:46px;height:46px;background:var(--sun);border:3px solid #7260c2;box-shadow:0 4px 0 #7260c2;display:grid;place-items:center;font-size:22px;image-rendering:pixelated}
 .logo-txt b{font-size:15px;letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1.1}
 .logo-txt span{font-size:11px;color:#6b6580;letter-spacing:.08em;text-transform:uppercase}
 nav{margin-left:auto;display:flex;gap:4px;align-items:center}
@@ -58,7 +57,7 @@ h1 .hl2{color:#fff}
 .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
 .stat{background:rgba(255,255,255,.16);border:1px solid var(--line);border-radius:14px;padding:14px}
 .stat b{font-size:22px;display:block;line-height:1}
-.stat span{font-size:12px;color:rgba(255,255,255,.8);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.stat span{font-size:12px;color:rgba(255,255,255,.92);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
 .legal{margin-top:34px;border-top:1px solid var(--line);padding-top:22px;display:grid;gap:14px}
 .legal-disclaimer,.legal-license{display:flex;flex-direction:column;gap:5px}
 .legal-disclaimer b,.legal-license b{font-size:13px;color:var(--sun)}
@@ -70,7 +69,7 @@ h1 .hl2{color:#fff}
 section{padding:76px 20px}
 .wrap{max-width:1240px;margin:0 auto}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
-.sec-kicker{font-family:'Minecraft Rus',monospace;font-size:12.5px;color:var(--sun);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.sec-kicker{font-family:'Minecraft Rus',monospace;font-size:12.5px;color:#ffdd55;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
 .sec-head h2{font-size:clamp(28px,3.6vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1.05}
 .sec-head p{color:rgba(255,255,255,.85);max-width:520px;font-size:15.5px}
 .paper-sec{background:var(--paper);color:var(--ink)}
@@ -150,10 +149,10 @@ section{padding:76px 20px}
 .doc-head .flag{width:56px;height:40px;border-radius:6px;overflow:hidden;border:2px solid rgba(255,255,255,.3);flex-shrink:0;display:grid;place-items:center;background:#e03131}
 .doc-head .flag i{display:block;width:18px;height:18px;background:#ffdd55;border-radius:50%;box-shadow:0 0 0 4px rgba(255,221,85,.35)}
 .doc-head b{font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-.doc-head span{font-size:12px;color:rgba(255,255,255,.75)}
+.doc-head span{font-size:12px;color:rgba(255,255,255,.9)}
 .doc-fields{display:grid;gap:12px;position:relative;z-index:1}
 .doc-fields div{border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:8px}
-.doc-fields span{font-size:11px;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.08em;font-weight:800;display:block}
+.doc-fields span{font-size:11px;color:rgba(255,255,255,.9);text-transform:uppercase;letter-spacing:.08em;font-weight:800;display:block}
 .doc-fields b{font-size:16px}
 .doc-stamp{margin-top:20px;display:inline-block;border:2px solid rgba(255,255,255,.55);color:#fff;padding:8px 14px;border-radius:8px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:13px;transform:rotate(-3deg)}
 
