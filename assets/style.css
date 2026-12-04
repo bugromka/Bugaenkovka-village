@@ -15,10 +15,7 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 ::selection{background:var(--sun);color:#fff}
 .pixel{font-family:'Minecraft Rus',monospace;letter-spacing:.02em}
-.emerald{width:28px;height:28px;display:inline-block;vertical-align:-8px;margin:0 5px;image-rendering:pixelated}
-.lic-meta .emerald{width:32px;height:32px;vertical-align:-10px}
-.fine .emerald{width:28px;height:28px;vertical-align:-8px}
-.price .emerald{width:26px;height:26px;vertical-align:-8px}
+.emerald{width:32px;height:32px;display:inline-block;vertical-align:-10px;margin:0 4px;image-rendering:pixelated}
 .mono{font-family:'Montserrat',sans-serif}
 
 /* HEADER */
