@@ -9,8 +9,10 @@
 <meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Manrope:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/minecraft-rus.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Minecraft Rus';src:url('assets/fonts/minecraft-rus.woff2') format('woff2'),url('assets/fonts/minecraft-rus.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
 :root{
   --bg:#8f7ed6; --bg2:#7260c2; --panel:#ffffff; --panel2:#f1eefc;
   --paper:#faf9fe; --paper2:#f0eeff; --ink:#333333; --ink2:#4b4659;
@@ -22,12 +24,16 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.6;overflow-x:hidden}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.6;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 ::selection{background:var(--sun);color:#fff}
-.pixel{font-family:'Press Start 2P',monospace;letter-spacing:.02em}
-.mono{font-family:'JetBrains Mono',monospace}
+.pixel{font-family:'Minecraft Rus',monospace;letter-spacing:.02em}
+.emerald{width:16px;height:16px;display:inline-block;vertical-align:-2px;margin:0 2px;image-rendering:pixelated}
+.lic-meta .emerald{width:18px;height:18px;vertical-align:-3px}
+.fine .emerald{width:14px;height:14px;vertical-align:-1px}
+.price .emerald{width:16px;height:16px}
+.mono{font-family:'Montserrat',sans-serif}
 
 /* HEADER */
 header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);color:#333}
@@ -70,7 +76,7 @@ h1 .hl2{color:var(--grass2)}
 .hero-img{border-radius:24px;overflow:hidden;border:1px solid var(--line);position:relative;min-height:420px;background:radial-gradient(circle at 50% 35%,#a897e8 0%,#7260c2 70%)}
 .hero-emblem{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
 .hero-emblem span{font-size:clamp(84px,11vw,130px);line-height:1;filter:drop-shadow(0 12px 32px rgba(255,255,255,.35))}
-.hero-emblem b{font-family:'Press Start 2P',monospace;font-size:19px;color:var(--sun);text-shadow:0 3px 0 #7260c2}
+.hero-emblem b{font-family:'Minecraft Rus',monospace;font-size:22px;color:var(--sun);text-shadow:0 3px 0 #7260c2}
 .hero-emblem i{font-style:normal;font-size:13.5px;color:rgba(255,255,255,.85);font-weight:600}
 .hero-img-cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:13px 15px;display:flex;justify-content:space-between;gap:10px;align-items:center}
 .hero-img-cap b{font-size:14px;color:#7260c2}
@@ -89,7 +95,7 @@ h1 .hl2{color:var(--grass2)}
 section{padding:76px 20px}
 .wrap{max-width:1240px;margin:0 auto}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
-.sec-kicker{font-family:'Press Start 2P',monospace;font-size:11px;color:var(--sun);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.sec-kicker{font-family:'Minecraft Rus',monospace;font-size:12.5px;color:var(--sun);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
 .sec-head h2{font-size:clamp(28px,3.6vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1.05}
 .sec-head p{color:rgba(255,255,255,.85);max-width:520px;font-size:15.5px}
 .paper-sec{background:var(--paper);color:var(--ink)}
@@ -121,7 +127,7 @@ section{padding:76px 20px}
 .article{border:1px solid var(--line-d);border-radius:14px;padding:16px 18px;background:var(--paper)}
 .article:hover{border-color:var(--grass)}
 .article h4{font-size:15px;display:flex;gap:10px;align-items:baseline}
-.article h4 .num{font-family:'JetBrains Mono',monospace;font-size:12px;background:var(--grass-d);color:#fff;padding:3px 8px;border-radius:6px;flex-shrink:0}
+.article h4 .num{font-family:'Montserrat',sans-serif;font-size:12px;background:var(--grass-d);color:#fff;padding:3px 8px;border-radius:6px;flex-shrink:0}
 .article p{font-size:14px;color:var(--ink2);margin-top:6px}
 .article .penalty{margin-top:8px;font-size:12.5px;font-weight:800;color:#b3261e;background:#fdecea;padding:6px 10px;border-radius:8px;display:inline-block}
 .article .note{margin-top:8px;font-size:12.5px;font-weight:700;color:#0e8f86;background:#e0f7f5;padding:6px 10px;border-radius:8px;display:inline-block}
@@ -181,7 +187,7 @@ section{padding:76px 20px}
 .cat{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:left;cursor:pointer;transition:.2s;color:#333;font:inherit}
 .cat:hover{transform:translateY(-3px)}
 .cat.active{border-color:var(--sun);background:var(--panel2);box-shadow:0 0 0 1px var(--sun)}
-.cat .letter{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;font-family:'Press Start 2P',monospace;font-size:18px;color:#fff;border:2px solid #7260c2;box-shadow:0 3px 0 #7260c2;margin-bottom:12px}
+.cat .letter{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;font-family:'Minecraft Rus',monospace;font-size:20px;color:#fff;border:2px solid #7260c2;box-shadow:0 3px 0 #7260c2;margin-bottom:12px}
 .cat h3{font-size:16px;margin-bottom:4px}
 .cat p{font-size:12.5px;color:#6b6580}
 .cat-panel{display:none;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;color:#333}
@@ -219,7 +225,7 @@ td .fine{font-weight:900;color:#b3261e;white-space:nowrap}
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--grass)}
 .result-card{background:#7260c2;color:#fff;border-radius:20px;padding:26px;position:sticky;top:90px}
 .result-card h3{font-size:16px;color:#4ecdc4;margin-bottom:12px}
-.result-text{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);border-radius:12px;padding:16px;font-family:'JetBrains Mono',monospace;font-size:13px;white-space:pre-wrap;line-height:1.7;min-height:220px}
+.result-text{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);border-radius:12px;padding:16px;font-family:'Montserrat',sans-serif;font-size:13px;white-space:pre-wrap;line-height:1.7;min-height:220px}
 .result-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
 .result-actions .btn{padding:11px 18px;font-size:13.5px}
 
@@ -415,7 +421,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="lic featured">
         <div class="lic-top"><div class="lic-ico" style="background:#4ecdc4">🏪</div><h3>Торговая лицензия</h3><div class="lic-for">Магазины · Лавки · Ярмарка · Аукцион</div></div>
         <div class="lic-body">
-          <div class="lic-meta"><div><b>10 💎</b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
+          <div class="lic-meta"><div><b>10 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
           <ul class="steps"><li><i>1</i> Получите паспорт гражданина СФ</li><li><i>2</i> Обратитесь к RomanBugaenko лично</li><li><i>3</i> Оплатите пошлину в казну ратуши</li><li><i>4</i> Получите лицензию и табличку «Лицензия №…»</li></ul>
           <button class="btn btn-sun" onclick="contactAdmin('Торговая лицензия')">Оформить у RomanBugaenko →</button>
         </div>
@@ -423,7 +429,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="lic">
         <div class="lic-top"><div class="lic-ico" style="background:#a897e8">🏗️</div><h3>Строительная лицензия</h3><div class="lic-for">Башни · Общественные здания · Дороги</div></div>
         <div class="lic-body">
-          <div class="lic-meta"><div><b>15 💎</b><span>Стоимость</span></div><div><b>60 дней</b><span>Срок действия</span></div></div>
+          <div class="lic-meta"><div><b>15 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>60 дней</b><span>Срок действия</span></div></div>
           <ul class="steps"><li><i>1</i> Паспорт гражданина СФ</li><li><i>2</i> План постройки (схема или скриншот)</li><li><i>3</i> Согласование с архитектором Администрации</li><li><i>4</i> Оплата и выдача разрешения</li></ul>
           <button class="btn btn-sun" onclick="contactAdmin('Строительная лицензия')">Оформить у RomanBugaenko →</button>
         </div>
@@ -431,7 +437,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="lic">
         <div class="lic-top"><div class="lic-ico" style="background:#a897e8">⛏️</div><h3>Лицензия на добычу</h3><div class="lic-for">Шахты · Карьеры · Алмазы и золото</div></div>
         <div class="lic-body">
-          <div class="lic-meta"><div><b>20 💎</b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
+          <div class="lic-meta"><div><b>20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
           <ul class="steps"><li><i>1</i> Паспорт + права категории B</li><li><i>2</i> Укажите место шахты на карте</li><li><i>3</i> Пройдите инструктаж по безопасности</li><li><i>4</i> Оплата и выдача лицензии</li></ul>
           <button class="btn btn-sun" onclick="contactAdmin('Лицензия на добычу')">Оформить у RomanBugaenko →</button>
         </div>
@@ -439,7 +445,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="lic">
         <div class="lic-top"><div class="lic-ico" style="background:#ff6b6b">🍞</div><h3>Лицензия на таверну и кухню</h3><div class="lic-for">Таверны · Пекарни · Рестораны</div></div>
         <div class="lic-body">
-          <div class="lic-meta"><div><b>8 💎</b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
+          <div class="lic-meta"><div><b>8 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>30 дней</b><span>Срок действия</span></div></div>
           <ul class="steps"><li><i>1</i> Паспорт гражданина СФ</li><li><i>2</i> Торговая лицензия</li><li><i>3</i> Санитарная проверка кухни</li><li><i>4</i> Оплата и выдача лицензии</li></ul>
           <button class="btn btn-sun" onclick="contactAdmin('Лицензия на таверну')">Оформить у RomanBugaenko →</button>
         </div>
@@ -447,7 +453,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="lic">
         <div class="lic-top"><div class="lic-ico" style="background:#7260c2">🚜</div><h3>Лицензия на фермерство</h3><div class="lic-for">Фермы · Поля · Животноводство</div></div>
         <div class="lic-body">
-          <div class="lic-meta"><div><b>5 💎</b><span>Стоимость</span></div><div><b>60 дней</b><span>Срок действия</span></div></div>
+          <div class="lic-meta"><div><b>5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>60 дней</b><span>Срок действия</span></div></div>
           <ul class="steps"><li><i>1</i> Паспорт гражданина СФ</li><li><i>2</i> Земельный участок в кадастре</li><li><i>3</i> Заявление в сельскохозяйственный отдел</li><li><i>4</i> Оплата и выдача лицензии</li></ul>
           <button class="btn btn-sun" onclick="contactAdmin('Лицензия на фермерство')">Оформить у RomanBugaenko →</button>
         </div>
@@ -455,7 +461,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="lic">
         <div class="lic-top"><div class="lic-ico" style="background:#ff6b6b">💥</div><h3>Разрешение на взрывчатку</h3><div class="lic-for">ТНТ · Порох · Горные работы</div></div>
         <div class="lic-body">
-          <div class="lic-meta"><div><b>25 💎</b><span>Стоимость</span></div><div><b>14 дней</b><span>Срок действия</span></div></div>
+          <div class="lic-meta"><div><b>25 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></b><span>Стоимость</span></div><div><b>14 дней</b><span>Срок действия</span></div></div>
           <ul class="steps"><li><i>1</i> Паспорт + лицензия на добычу</li><li><i>2</i> План взрывных работ</li><li><i>3</i> Экзамен по безопасности (устно)</li><li><i>4</i> Оплата и выдача разрешения</li></ul>
           <button class="btn btn-sun" onclick="contactAdmin('Разрешение на взрывчатку')">Оформить у RomanBugaenko →</button>
         </div>
@@ -541,7 +547,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="exam-box">
         <h4>📝 Экзамен</h4>
         <ol><li>Теория: 5 вопросов, допуск — 4 верных</li><li>Практика: плавание по маршруту без столкновений</li><li>Проверка лодки и жилета</li></ol>
-        <div class="price">Стоимость: 3 💎 · Срок: 1 день</div>
+        <div class="price">Стоимость: 3 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 1 день</div>
       </div>
     </div>
 
@@ -561,7 +567,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="exam-box">
         <h4>📝 Экзамен</h4>
         <ol><li>Теория: 10 вопросов, допуск — 8 верных</li><li>Практика: маршрут с грузом (вьючные сумки)</li><li>Парковка и привязь животного</li></ol>
-        <div class="price">Стоимость: 5 💎 · Срок: 1 день</div>
+        <div class="price">Стоимость: 5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 1 день</div>
       </div>
     </div>
 
@@ -581,7 +587,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="exam-box">
         <h4>📝 Экзамен</h4>
         <ol><li>Теория: 15 вопросов, допуск — 12 верных</li><li>Практика: город + трасса, проверка парковки</li><li>Действия при ДТП (симуляция)</li></ol>
-        <div class="price">Стоимость: 12 💎 · Срок: 2 дня</div>
+        <div class="price">Стоимость: 12 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 2 дня</div>
       </div>
     </div>
 
@@ -601,7 +607,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <div class="exam-box">
         <h4>📝 Экзамен</h4>
         <ol><li>Теория: 20 вопросов, допуск — 17 верных</li><li>Практика: полный рейс по расписанию</li><li>Действия при аварии и эвакуации пассажиров</li></ol>
-        <div class="price">Стоимость: 20 💎 · Срок: 3 дня</div>
+        <div class="price">Стоимость: 20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"> · Срок: 3 дня</div>
       </div>
     </div>
 
@@ -624,14 +630,14 @@ footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;c
       <table>
         <thead><tr><th>Нарушение</th><th>Статья</th><th>Штраф</th><th>Дополнительно</th></tr></thead>
         <tbody>
-          <tr><td>Превышение скорости в деревне</td><td>ПДД, ст. 4</td><td><span class="fine">1 💎</span></td><td>Предупреждение при первом нарушении</td></tr>
-          <tr><td>Парковка в неположенном месте</td><td>ПДД, ст. 7</td><td><span class="fine">1 💎</span></td><td>Эвакуация транспорта</td></tr>
-          <tr><td>Езда без прав</td><td>УК, ст. 8</td><td><span class="fine">5 💎</span></td><td>Конфискация транспорта</td></tr>
-          <tr><td>Езда в нетрезвом виде</td><td>ПДД, ст. 9</td><td><span class="fine">3 💎</span></td><td>Лишение прав на 7 дней</td></tr>
-          <tr><td>Торговля без лицензии</td><td>ГК, ст. 2</td><td><span class="fine">5 💎</span></td><td>Закрытие лавки до оформления</td></tr>
-          <tr><td>Гриферство</td><td>УК, ст. 1</td><td><span class="fine">5–20 💎</span></td><td>Тюрьма до 3 дней</td></tr>
-          <tr><td>Незаконная добыча алмазов</td><td>УК, ст. 6</td><td><span class="fine">8 💎</span></td><td>Конфискация добычи</td></tr>
-          <tr><td>Просроченный паспорт</td><td>ГК, ст. 1</td><td><span class="fine">1 💎</span></td><td>Запрет торговли до продления</td></tr>
+          <tr><td>Превышение скорости в деревне</td><td>ПДД, ст. 4</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Предупреждение при первом нарушении</td></tr>
+          <tr><td>Парковка в неположенном месте</td><td>ПДД, ст. 7</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Эвакуация транспорта</td></tr>
+          <tr><td>Езда без прав</td><td>УК, ст. 8</td><td><span class="fine">5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Конфискация транспорта</td></tr>
+          <tr><td>Езда в нетрезвом виде</td><td>ПДД, ст. 9</td><td><span class="fine">3 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Лишение прав на 7 дней</td></tr>
+          <tr><td>Торговля без лицензии</td><td>ГК, ст. 2</td><td><span class="fine">5 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Закрытие лавки до оформления</td></tr>
+          <tr><td>Гриферство</td><td>УК, ст. 1</td><td><span class="fine">5–20 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Тюрьма до 3 дней</td></tr>
+          <tr><td>Незаконная добыча алмазов</td><td>УК, ст. 6</td><td><span class="fine">8 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Конфискация добычи</td></tr>
+          <tr><td>Просроченный паспорт</td><td>ГК, ст. 1</td><td><span class="fine">1 <img class="emerald" src="assets/emerald.png" alt="изумруд" loading="lazy"></span></td><td>Запрет торговли до продления</td></tr>
         </tbody>
       </table>
     </div>
