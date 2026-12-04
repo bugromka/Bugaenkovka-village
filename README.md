@@ -40,3 +40,5 @@ python3 -m http.server 8000
 - **Montserrat** — основной шрифт (Google Fonts)
 - **Minecraft Rus** — пиксельный шрифт для акцентов, локально: `assets/fonts/minecraft-rus.woff2` / `.ttf`
 - `assets/emerald.png` — иконка изумруда (валюта СФ)
+- `assets/favicon.png` — фавикон (домик)
+- Флаг СФ — красное полотно с солнцем по центру (используется в макете паспорта)
