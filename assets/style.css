@@ -55,6 +55,11 @@ h1 .hl2{color:#fff}
 .stat{background:rgba(255,255,255,.16);border:1px solid var(--line);border-radius:14px;padding:14px}
 .stat b{font-size:22px;display:block;line-height:1}
 .stat span{font-size:12px;color:rgba(255,255,255,.92);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.gov-photo{margin:0 0 26px;border-radius:20px;overflow:hidden;border:1px solid var(--line);position:relative;box-shadow:0 10px 30px rgba(114,96,194,.12)}
+.gov-photo img{width:100%;display:block}
+.gov-photo-cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:12px 15px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.gov-photo-cap b{font-size:14px;color:#7260c2}
+.gov-photo-cap span{font-size:12px;color:#6b6580}
 .legal{margin-top:34px;border-top:1px solid var(--line);padding-top:22px;display:grid;gap:14px}
 .legal-disclaimer,.legal-license{display:flex;flex-direction:column;gap:5px}
 .legal-disclaimer b,.legal-license b{font-size:13px;color:var(--sun)}
