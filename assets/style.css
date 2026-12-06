@@ -64,6 +64,19 @@ h1 .hl2{color:#fff}
 
 /* TICKER */
 
+/* HUB CATALOG */
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.hub-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px;color:#333;transition:.2s;position:relative}
+.hub-card:hover{transform:translateY(-4px);border-color:#a897e8}
+.hub-card .ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:#f1eefc;border:2px solid #7260c2}
+.hub-card h3{font-size:18px;margin-bottom:6px}
+.hub-card p{font-size:13.5px;color:#6b6580;line-height:1.55}
+.hub-card .links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.hub-card .links a{font-size:12.5px;font-weight:800;color:#7260c2;background:#f1eefc;border-radius:999px;padding:6px 12px;transition:.2s}
+.hub-card .links a:hover{background:#7260c2;color:#fff}
+.hub-card .tag{position:absolute;top:16px;right:16px;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:#f1eefc;color:#7260c2}
+.hub-card.soon{border-style:dashed;opacity:.8}
+
 /* SECTIONS */
 section{padding:76px 20px}
 .wrap{max-width:1240px;margin:0 auto}
