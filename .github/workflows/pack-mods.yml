@@ -1,0 +1,40 @@
+name: Pack mods archive
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pack-mods
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all jar assets from the mods release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p jars
+          gh release download mods-1.21.1 --repo "$GITHUB_REPOSITORY" --pattern "*.jar" --dir jars --clobber
+          echo "Jars downloaded: $(ls jars/*.jar | wc -l)"
+
+      - name: Pack into single archive
+        run: |
+          cd jars
+          zip -r ../bugaenkovka-mods-1.21.1.zip .
+          cd ..
+          ls -la bugaenkovka-mods-1.21.1.zip
+
+      - name: Upload archive to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload mods-1.21.1 bugaenkovka-mods-1.21.1.zip --repo "$GITHUB_REPOSITORY" --clobber
+          echo "Archive uploaded:"
+          gh release view mods-1.21.1 --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | select(.name | endswith(".zip")) | "\(.name) — \(.size) bytes"'
