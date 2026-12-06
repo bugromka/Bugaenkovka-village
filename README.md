@@ -54,6 +54,7 @@ python3 -m http.server 8000
 - **Minecraft Rus** — пиксельный шрифт для акцентов, локально: `assets/fonts/minecraft-rus.woff2` / `.ttf`
 - `assets/favicon.png` — фавикон (домик)
 - `assets/goldcoin.png` — золотая монета из Create Deco (валюта СФ)
+- `assets/admin.jpg` — фото здания Администрации д. Бугаенковка (секция на главной)
 - Флаг СФ — красное полотно с солнцем по центру (используется в макете паспорта)
 
 ## Сроки действия
