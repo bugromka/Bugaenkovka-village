@@ -211,7 +211,7 @@ td .fine{font-weight:900;color:#b3261e;white-space:nowrap}
 
 /* FOOTER */
 footer{background:#fff;border-top:1px solid var(--line);padding:50px 20px 30px;color:#4b4659}
-.foot-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
 .foot-in h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#7260c2;margin-bottom:14px}
 .foot-in a{display:block;font-size:14px;color:#6b6580;padding:4px 0}
 .foot-in a:hover{color:#7260c2}
