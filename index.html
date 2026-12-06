@@ -72,6 +72,44 @@
   </div>
 </section>
 
+<!-- GOVERNMENT -->
+<section class="paper-sec" id="gov">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="sec-kicker">Правительство СФ</div><h2>Администрация д. Бугаенковка</h2></div>
+      <p>Высший орган власти Федерации. Все документы — паспорта, лицензии, права — выдаются только лично у главы СФ RomanBugaenko. Электронная подача не предусмотрена.</p>
+    </div>
+    <div class="form-grid">
+      <div class="form-card">
+        <h3>🏛️ Как оформить документ</h3>
+        <p>Порядок одинаковый для паспорта, лицензий и прав на транспорт.</p>
+        <ul class="steps" style="margin-bottom:16px">
+          <li><i>1</i> Соберите документы по чек-листу нужной услуги (страницы «Паспорт», «Лицензии», «Транспорт»)</li>
+          <li><i>2</i> Напишите RomanBugaenko в игре (/msg RomanBugaenko)</li>
+          <li><i>3</i> Придите в Правительство СФ (Администрация д. Бугаенковка): верхний мир, X -231, Y 66, Z -255</li>
+          <li><i>4</i> Оплатите пошлину золотыми монетами и получите документ лично</li>
+        </ul>
+        <div style="background:#fdecea;border-radius:12px;padding:12px 14px;font-size:13px;color:#b3261e;font-weight:700">⚠️ Портал не принимает заявления онлайн. Документы через сторонние формы и ботов недействительны.</div>
+      </div>
+      <div class="result-card">
+        <h3>👤 RomanBugaenko — глава СФ</h3>
+        <div class="doc-fields" style="margin-bottom:8px">
+          <div><span>Кто оформляет</span><b>RomanBugaenko</b></div>
+          <div><span>Что оформляет</span><b>Паспорта · Лицензии · Права A–D</b></div>
+          <div><span>Где</span><b>Правительство СФ (верхний мир, X -231, Y 66, Z -255)</b></div>
+          <div><span>Как обратиться</span><b>Личное сообщение в игре: /msg RomanBugaenko</b></div>
+          <div><span>Срок оформления</span><b>1 игровой день при полном пакете документов</b></div>
+        </div>
+        <div class="result-actions">
+          <button class="btn btn-sun" onclick="copyGov()">📋 Копировать контакты</button>
+          <a class="btn btn-ghost" href="apply.html">Все услуги →</a>
+        </div>
+        <p style="margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.92)">Утерянный паспорт восстанавливается за 3 золотые монеты. Вопросы по законам и нарушениям — тоже к RomanBugaenko.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><div><div class="sec-kicker">Вопросы</div><h2>Частые вопросы</h2></div></div>
@@ -119,7 +157,21 @@ nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'))
 document.querySelectorAll('.faq-q').forEach(q=>{
   q.onclick=()=>q.closest('.faq-item').classList.toggle('open');
 });
+
+// Government contacts
+function showToast(msg){
+  const t=document.getElementById('toast');
+  if(!t)return;
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2600);
+}
+function copyGov(){
+  const txt='Администрация д. Бугаенковка (Правительство СФ): оформление документов — RomanBugaenko. В игре: /msg RomanBugaenko. Адрес: верхний мир, X -231, Y 66, Z -255. Срок — 1 игровой день при полном пакете документов.';
+  navigator.clipboard.writeText(txt).then(()=>showToast('📋 Контакты скопированы!')).catch(()=>showToast('Не удалось скопировать'));
+}
 </script>
+
+<div class="toast" id="toast">Скопировано!</div>
 
 </body>
 </html>
