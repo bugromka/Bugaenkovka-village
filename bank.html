@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ГУП «СПБ» — Бугаенковка</title>
+<meta name="description" content="ГУП «СПБ» — банк игрового мира Бугаенковка. Владелец — RomanBugaenko. Банк занимается созданием золотых монет — официальной валюты Солнечноградской Федерации.">
+<meta name="copyright" content="© 2026 RomanBugaenko. Все права защищены. Использование материалов без согласия правообладателя запрещено.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/minecraft-rus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html">
+      <div class="logo-txt"><b>Бугаенковка</b><span>Официальный портал</span></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav id="nav">
+      <a href="index.html">Главная</a>
+      <a href="laws.html">Законы</a>
+      <a href="licenses.html">Лицензии</a>
+      <a href="passport.html">Паспорт</a>
+      <a href="transport.html">Транспорт</a>
+      <a href="perevozki.html">Перевозки</a>
+      <a href="bank.html" class="active">Банк</a>
+      <a href="mods.html">Моды</a>
+      <a href="transport.html#fines">Штрафы</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-sub">
+<section class="paper-sec" id="bank">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="sec-kicker">Банк</div><h2>ГУП «СПБ»</h2></div>
+      <p>Банк игрового мира. Владелец — RomanBugaenko. Предприятие занимается созданием золотых монет — официальной валюты Солнечноградской Федерации.</p>
+    </div>
+    <div style="margin-bottom:20px;background:#f1eefc;border:1px solid #ddd6ef;border-radius:12px;padding:13px 15px;font-size:13.5px;color:#4b4659"><b style="color:#7260c2">💰 Золотая монета — единственная валюта СФ.</b> Монеты создаёт ГУП «СПБ». Все вопросы к банку — лично владельцу.</div>
+    <div class="form-grid">
+      <div class="form-card">
+        <h3>🪙 ГУП «СПБ»</h3>
+        <p style="font-size:13.5px;color:#4b4659;margin-bottom:14px">Государственное унитарное предприятие. Владелец — <b>RomanBugaenko</b>. Банк занимается созданием золотых монет, которыми жители платят за проезд, документы и штрафы.</p>
+        <p style="font-size:12.5px;font-weight:800;color:#7260c2;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px">Что делает банк</p>
+        <ul class="req-list" style="margin-bottom:18px">
+          <li>Создание золотых монет — официальной валюты СФ</li>
+          <li>Монета — золотая монета Create Deco</li>
+          <li>Монеты используются для оплаты проезда, оформления документов и уплаты штрафов</li>
+          <li>Обращения и заказы на монеты — только лично через владельца банка</li>
+        </ul>
+        <div style="background:#fdecea;border-radius:12px;padding:12px 14px;font-size:13.5px;color:#b3261e;font-weight:700">⚠️ Подделка монет и выпуск собственных денежных знаков запрещены — наказание по Правилам сервера.</div>
+      </div>
+      <div class="result-card">
+        <h3>🏦 Карточка банка</h3>
+        <div class="doc-fields" style="margin-bottom:8px">
+          <div><span>Название</span><b>ГУП «СПБ»</b></div>
+          <div><span>Тип</span><b>Банк — государственное унитарное предприятие</b></div>
+          <div><span>Владелец</span><b>RomanBugaenko</b></div>
+          <div><span>Деятельность</span><b>Создание золотых монет</b></div>
+          <div><span>Валюта</span><b>Золотая монета <img class="coin" src="assets/goldcoin.png" alt="золотая монета" loading="lazy"></b></div>
+          <div><span>Как обратиться</span><b>/msg RomanBugaenko в игре</b></div>
+        </div>
+        <div class="result-actions">
+          <button class="btn btn-sun" onclick="copySpb()">📋 Копировать контакты</button>
+        </div>
+        <p style="margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.92)">Вопрос по монетам, чеканке или расчётам — пишите RomanBugaenko: /msg RomanBugaenko.</p>
+      </div>
+    </div>
+    <div class="law-panel active" style="margin-top:20px">
+      <h3 style="margin-bottom:14px">Монеты и банк</h3>
+      <div class="articles">
+        <div class="article"><h4><span class="num">Б-1</span> Золотая монета</h4><p>Золотая монета — единственная валюта Солнечноградской Федерации. Монеты создаёт ГУП «СПБ».</p><span class="note">Монета — золотая монета Create Deco</span></div>
+        <div class="article"><h4><span class="num">Б-2</span> Где используются монеты</h4><p>Оплата проезда ГУП «СРД» (билет — 3 монеты, грузовые — 1 монета за 10 посылок), оформление документов и уплата штрафов.</p><span class="note">Тарифы перевозок — на странице «Перевозки»</span></div>
+        <div class="article"><h4><span class="num">Б-3</span> Как обратиться в банк</h4><p>Все вопросы по созданию монет и расчётам с банком решаются лично с владельцем предприятия.</p><span class="note">Контакт: /msg RomanBugaenko в игре</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><div class="logo-txt"><b>Бугаенковка</b><span>Официальный портал</span></div></a>
+      <p>Официальный портал семейного Minecraft-сервера Бугаенковка: государства, организации, документы и жизнь игрового мира.</p>
+    </div>
+    <div><h4>Администрация</h4><a href="apply.html">Администрация д. Бугаенковка</a><a href="perevozki.html">ГУП «СРД»</a><a href="bank.html">ГУП «СПБ»</a></div>
+    <div><h4>Сообщество</h4><a href="mods.html">Моды</a><a href="rules.html">Правила сервера</a></div>
+  </div>
+  <div class="legal">
+    <div class="legal-disclaimer">
+      <b>⚠️ Уведомление</b>
+      <span>Солнечноградская Федерация, деревня Бугаенковка и другие государства, населённые пункты и организации, представленные на портале, — вымышленные образования внутри игры Minecraft. Они являются виртуальными и не имеют отношения к реальным событиям, лицам, организациям и государствам. Все совпадения случайны.</span>
+    </div>
+    <div class="legal-license">
+      <b>📜 Лицензия на материалы портала</b>
+      <span>Все материалы портала (тексты, структура, дизайн, графика) являются интеллектуальной собственностью RomanBugaenko и охраняются авторским правом. Любое копирование, распространение, изменение или использование материалов полностью или частично без предварительного письменного согласия RomanBugaenko запрещено.</span>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 RomanBugaenko · Правительство СФ. Все права защищены.</span><span>Сделано жителями для жителей</span></div>
+</footer>
+
+
+
+<div class="toast" id="toast">Скопировано!</div>
+
+<script>
+// Mobile menu
+const burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.onclick=()=>nav.classList.toggle('open');
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+
+function showToast(msg){
+  const t=document.getElementById('toast');
+  if(!t)return;
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2600);
+}
+function copySpb(){
+  const txt='ГУП «СПБ» — банк, владелец RomanBugaenko. Создание золотых монет — официальной валюты Солнечноградской Федерации. Контакты: /msg RomanBugaenko в игре.';
+  navigator.clipboard.writeText(txt).then(()=>showToast('📋 Контакты скопированы!')).catch(()=>showToast('Не удалось скопировать'));
+}
+</script>
+
+</body>
+</html>
